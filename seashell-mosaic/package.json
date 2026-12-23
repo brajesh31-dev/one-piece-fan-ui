@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-seashell-mosaic",
+  "version": "0.1.0",
+  "description": "Create a 4\u00d74 original shell mosaic with optional mirror pairing and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "seashell-mosaic.css",
+    "seashell-mosaic.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "seashell-mosaic"
+  }
+}
