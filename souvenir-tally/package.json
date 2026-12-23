@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-souvenir-tally",
+  "version": "0.1.0",
+  "description": "Record quantities in fictional market souvenir categories, with adjustable counts and an overall total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "souvenir-tally.css",
+    "souvenir-tally.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "souvenir-tally"
+  }
+}
