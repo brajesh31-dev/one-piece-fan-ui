@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-postcard-rack",
+  "version": "0.1.0",
+  "description": "Filter an imaginary rack of collected postcards by scene and saved favorites.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "postcard-rack.css",
+    "postcard-rack.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "postcard-rack"
+  }
+}
