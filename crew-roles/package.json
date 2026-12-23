@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-crew-roles",
+  "version": "0.1.0",
+  "description": "Assign imaginary crew members to peaceful creative roles, one role per member, with unique assignment validation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "crew-roles.css",
+    "crew-roles.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "crew-roles"
+  }
+}
