@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-sail-swatch",
+  "version": "0.1.0",
+  "description": "Preview an original decorative fabric swatch with colors, pattern and border choices. Not functional sail design or navigation advice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sail-swatch.css",
+    "sail-swatch.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "sail-swatch"
+  }
+}
