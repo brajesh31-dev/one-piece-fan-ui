@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-galley-menu",
+  "version": "0.1.0",
+  "description": "Build an imaginary shared menu by selecting decorative dish cards and calculate the number selected. No dietary advice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "galley-menu.css",
+    "galley-menu.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "galley-menu"
+  }
+}
