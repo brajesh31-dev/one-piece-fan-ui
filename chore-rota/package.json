@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-chore-rota",
+  "version": "0.1.0",
+  "description": "Schedule sample creative chores in three fictional time slots; reject double booking of the same crew member or slot.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "chore-rota.css",
+    "chore-rota.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "chore-rota"
+  }
+}
