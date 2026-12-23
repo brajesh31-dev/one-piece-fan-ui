@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-island-index",
+  "version": "0.1.0",
+  "description": "Sort fictional postcard groups by island name or collection size, with a live search.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "island-index.css",
+    "island-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "island-index"
+  }
+}
