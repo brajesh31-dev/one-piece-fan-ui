@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-deck-bunting",
+  "version": "0.1.0",
+  "description": "Design decorative pennants for a fictional celebration, adjusting count and alternating colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "deck-bunting.css",
+    "deck-bunting.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "deck-bunting"
+  }
+}
