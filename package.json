@@ -1,0 +1,51 @@
+{
+  "name": "@brajesh31-dev/one-piece-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional peaceful nautical scrapbook controls inspired by One Piece.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "island-postcard-album",
+    "postcard-rack",
+    "souvenir-tally",
+    "island-index",
+    "wax-seal",
+    "shell-catalog",
+    "coastal-palette",
+    "galley-menu",
+    "citrus-crates",
+    "tea-tray",
+    "recipe-card-tokens",
+    "galley-tickets",
+    "pantry-shelf",
+    "crew-roles",
+    "chore-rota",
+    "deck-bunting",
+    "book-lending",
+    "songbook-playlist",
+    "scrapbook-packing",
+    "sail-swatch",
+    "seashell-mosaic",
+    "nautical-memory",
+    "harbor-festival-poster",
+    "photo-journal",
+    "souvenir-islands"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "scrapbook",
+    "postcards",
+    "accessibility"
+  ]
+}
