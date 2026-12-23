@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-recipe-card-tokens",
+  "version": "0.1.0",
+  "description": "Scale an imaginary recipe-card set of decorative paper recipe tokens, not real quantities or dietary guidance.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "recipe-card-tokens.css",
+    "recipe-card-tokens.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "recipe-card-tokens"
+  }
+}
