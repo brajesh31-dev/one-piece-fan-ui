@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-pantry-shelf",
+  "version": "0.1.0",
+  "description": "Organize fictional pantry labels by shelf and quantities, preventing duplicate item names. Stock labels only.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pantry-shelf.css",
+    "pantry-shelf.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "pantry-shelf"
+  }
+}
