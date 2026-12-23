@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-coastal-palette",
+  "version": "0.1.0",
+  "description": "Compose a four-color swatch strip for an illustrated coastal sketch, reorder adjacent colors and copy a local hex list.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "coastal-palette.css",
+    "coastal-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "coastal-palette"
+  }
+}
