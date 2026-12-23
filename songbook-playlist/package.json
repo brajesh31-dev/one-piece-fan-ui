@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-songbook-playlist",
+  "version": "0.1.0",
+  "description": "Arrange an imaginary songbook sequence, move the selected original title to another slot, and export the list. No copyrighted lyrics or audio.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "songbook-playlist.css",
+    "songbook-playlist.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "songbook-playlist"
+  }
+}
