@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-galley-tickets",
+  "version": "0.1.0",
+  "description": "Manage sample galley order tickets, with priority insertion, first ticket completion and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "galley-tickets.css",
+    "galley-tickets.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "galley-tickets"
+  }
+}
