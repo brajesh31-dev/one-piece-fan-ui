@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-island-postcard-album",
+  "version": "0.1.0",
+  "description": "Arrange five original island postcard illustrations into a numbered album, choose a layout, edit captions, preserve a named bookmark and undo album edits.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "island-postcard-album.css",
+    "island-postcard-album.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "island-postcard-album"
+  }
+}
