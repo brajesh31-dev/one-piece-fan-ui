@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-wax-seal",
+  "version": "0.1.0",
+  "description": "Design an original decorative wax seal with a short monogram, shape and color; no official symbol.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "wax-seal.css",
+    "wax-seal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "wax-seal"
+  }
+}
