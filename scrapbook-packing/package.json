@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-scrapbook-packing",
+  "version": "0.1.0",
+  "description": "Check off imaginary stationery supplies and calculate the number packed in a paper travel scrapbook.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scrapbook-packing.css",
+    "scrapbook-packing.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "scrapbook-packing"
+  }
+}
