@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-shell-catalog",
+  "version": "0.1.0",
+  "description": "Catalog imaginary shell specimens by name, prevent duplicates, and export the local catalog.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shell-catalog.css",
+    "shell-catalog.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "shell-catalog"
+  }
+}
