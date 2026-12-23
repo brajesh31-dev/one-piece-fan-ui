@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-citrus-crates",
+  "version": "0.1.0",
+  "description": "Adjust imaginary crate capacities and count filled crates and spare slots.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "citrus-crates.css",
+    "citrus-crates.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "citrus-crates"
+  }
+}
