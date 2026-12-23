@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-nautical-memory",
+  "version": "0.1.0",
+  "description": "Match four pairs of original nautical postcard motifs, including a keyboard-friendly restart and attempt count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "nautical-memory.css",
+    "nautical-memory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "nautical-memory"
+  }
+}
