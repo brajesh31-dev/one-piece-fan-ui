@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-book-lending",
+  "version": "0.1.0",
+  "description": "Lend fictional library titles to imaginary crew members, mark returns, and report available copies.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "book-lending.css",
+    "book-lending.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "book-lending"
+  }
+}
