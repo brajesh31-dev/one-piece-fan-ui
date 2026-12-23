@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/one-piece-souvenir-islands",
+  "version": "0.1.0",
+  "description": "Mark collectible souvenir icons on a decorative fictional island chart; this is not a route planner or real navigation map.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "souvenir-islands.css",
+    "souvenir-islands.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
+    "directory": "souvenir-islands"
+  }
+}
