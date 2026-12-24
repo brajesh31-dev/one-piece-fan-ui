@@ -1,0 +1,18 @@
+{
+  "slug": "galley-menu",
+  "title": "Galley Menu",
+  "category": "Galley",
+  "description": "Build an imaginary shared menu by selecting decorative dish cards and calculate the number selected. No dietary advice.",
+  "package": "@brajesh31-dev/one-piece-galley-menu",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "galley-menu.css",
+  "script": "galley-menu.js",
+  "art": "assets/galley-menu.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
