@@ -1,0 +1,21 @@
+{
+  "summary": "10 STICKERS",
+  "status": "",
+  "controls": {
+    "sets": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    },
+    "citrus": {
+      "value": "3",
+      "checked": null,
+      "disabled": false
+    },
+    "tea": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
