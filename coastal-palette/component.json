@@ -1,0 +1,18 @@
+{
+  "slug": "coastal-palette",
+  "title": "Coastal Palette",
+  "category": "Postcards",
+  "description": "Compose a four-color swatch strip for an illustrated coastal sketch, reorder adjacent colors and copy a local hex list.",
+  "package": "@brajesh31-dev/one-piece-coastal-palette",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "coastal-palette.css",
+  "script": "coastal-palette.js",
+  "art": "assets/coastal-palette.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
