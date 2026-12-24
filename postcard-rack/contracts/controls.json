@@ -1,0 +1,50 @@
+{
+  "component": "postcard-rack",
+  "controls": [
+    {
+      "id": "scene",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Scene",
+      "value": "All",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Harbor",
+          "label": "Harbor"
+        },
+        {
+          "value": "Garden",
+          "label": "Garden"
+        },
+        {
+          "value": "Winter",
+          "label": "Winter"
+        }
+      ]
+    },
+    {
+      "id": "favorites",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": false,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
