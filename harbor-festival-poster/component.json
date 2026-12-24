@@ -1,0 +1,18 @@
+{
+  "slug": "harbor-festival-poster",
+  "title": "Harbor Festival Poster",
+  "category": "Craft",
+  "description": "Compose a local festival poster preview with original headline, subtitle, date, and color theme. No event submission.",
+  "package": "@brajesh31-dev/one-piece-harbor-festival-poster",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "harbor-festival-poster.css",
+  "script": "harbor-festival-poster.js",
+  "art": "assets/harbor-festival-poster.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
