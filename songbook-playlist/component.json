@@ -1,0 +1,18 @@
+{
+  "slug": "songbook-playlist",
+  "title": "Songbook Playlist",
+  "category": "Crew",
+  "description": "Arrange an imaginary songbook sequence, move the selected original title to another slot, and export the list. No copyrighted lyrics or audio.",
+  "package": "@brajesh31-dev/one-piece-songbook-playlist",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "songbook-playlist.css",
+  "script": "songbook-playlist.js",
+  "art": "assets/songbook-playlist.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
