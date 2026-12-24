@@ -1,0 +1,33 @@
+{
+  "component": "scrapbook-packing",
+  "controls": [
+    {
+      "id": "pack",
+      "tag": "button",
+      "type": "submit",
+      "label": "Pack all",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear packing",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
