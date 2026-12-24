@@ -1,0 +1,16 @@
+{
+  "component": "recipe-card-tokens",
+  "title": "Recipe Card Tokens",
+  "description": "Scale the decorative recipe-card sticker set to three.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sets",
+      "value": "3"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "15 STICKERS"
+  }
+}
