@@ -1,0 +1,42 @@
+{
+  "component": "island-index",
+  "controls": [
+    {
+      "id": "sort",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Sort",
+      "value": "name",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "name",
+          "label": "Island name"
+        },
+        {
+          "value": "count",
+          "label": "Collection size"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "tag": "input",
+      "type": "search",
+      "label": "Filter",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
