@@ -1,0 +1,81 @@
+{
+  "component": "crew-roles",
+  "controls": [
+    {
+      "id": "member",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Member",
+      "value": "Luffy",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Luffy",
+          "label": "Luffy"
+        },
+        {
+          "value": "Nami",
+          "label": "Nami"
+        },
+        {
+          "value": "Sanji",
+          "label": "Sanji"
+        },
+        {
+          "value": "Usopp",
+          "label": "Usopp"
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Role",
+      "value": "Postcard editor",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Postcard editor",
+          "label": "Postcard editor"
+        },
+        {
+          "value": "Galley card keeper",
+          "label": "Galley card keeper"
+        },
+        {
+          "value": "Songbook keeper",
+          "label": "Songbook keeper"
+        },
+        {
+          "value": "Festival decorator",
+          "label": "Festival decorator"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "type": "submit",
+      "label": "Assign role",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
