@@ -1,0 +1,18 @@
+{
+  "slug": "tea-tray",
+  "title": "Tea Tray",
+  "category": "Galley",
+  "description": "Arrange up to six fictional tea cups on an illustrated tray and clear individual positions.",
+  "package": "@brajesh31-dev/one-piece-tea-tray",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "tea-tray.css",
+  "script": "tea-tray.js",
+  "art": "assets/tea-tray.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
