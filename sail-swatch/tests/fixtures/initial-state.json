@@ -1,0 +1,21 @@
+{
+  "summary": "STRIPE SWATCH",
+  "status": "",
+  "controls": {
+    "a": {
+      "value": "#226b98",
+      "checked": null,
+      "disabled": false
+    },
+    "b": {
+      "value": "#b44b3b",
+      "checked": null,
+      "disabled": false
+    },
+    "motif": {
+      "value": "Stripe",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
