@@ -1,0 +1,18 @@
+{
+  "slug": "recipe-card-tokens",
+  "title": "Recipe Card Tokens",
+  "category": "Galley",
+  "description": "Scale an imaginary recipe-card set of decorative paper recipe tokens, not real quantities or dietary guidance.",
+  "package": "@brajesh31-dev/one-piece-recipe-card-tokens",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "recipe-card-tokens.css",
+  "script": "recipe-card-tokens.js",
+  "art": "assets/recipe-card-tokens.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
