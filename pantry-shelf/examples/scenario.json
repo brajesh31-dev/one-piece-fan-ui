@@ -1,0 +1,19 @@
+{
+  "component": "pantry-shelf",
+  "title": "Pantry Shelf",
+  "description": "Add the initial Tea label of two units, then reject its duplicate.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 LABELLED ITEMS"
+  }
+}
