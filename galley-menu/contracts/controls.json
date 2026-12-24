@@ -1,0 +1,33 @@
+{
+  "component": "galley-menu",
+  "controls": [
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear menu",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export menu",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
