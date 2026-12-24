@@ -1,0 +1,64 @@
+{
+  "component": "seashell-mosaic",
+  "controls": [
+    {
+      "id": "tile",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Tile",
+      "value": "1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "1",
+          "label": "Cream shell"
+        },
+        {
+          "value": "2",
+          "label": "Blue shell"
+        },
+        {
+          "value": "3",
+          "label": "Gold shell"
+        },
+        {
+          "value": "0",
+          "label": "Empty"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": true,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo tile",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
