@@ -1,0 +1,18 @@
+{
+  "slug": "book-lending",
+  "title": "Book Lending",
+  "category": "Crew",
+  "description": "Lend fictional library titles to imaginary crew members, mark returns, and report available copies.",
+  "package": "@brajesh31-dev/one-piece-book-lending",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "book-lending.css",
+  "script": "book-lending.js",
+  "art": "assets/book-lending.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
