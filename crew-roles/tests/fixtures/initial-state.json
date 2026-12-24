@@ -1,0 +1,21 @@
+{
+  "summary": "0 ASSIGNED",
+  "status": "",
+  "controls": {
+    "member": {
+      "value": "Luffy",
+      "checked": null,
+      "disabled": false
+    },
+    "role": {
+      "value": "Postcard editor",
+      "checked": null,
+      "disabled": false
+    },
+    "assign": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
