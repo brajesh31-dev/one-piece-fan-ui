@@ -1,0 +1,26 @@
+{
+  "summary": "0/3 SLOTS",
+  "status": "",
+  "controls": {
+    "slot": {
+      "value": "Morning",
+      "checked": null,
+      "disabled": false
+    },
+    "member": {
+      "value": "Nami",
+      "checked": null,
+      "disabled": false
+    },
+    "chore": {
+      "value": "Postcards",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
