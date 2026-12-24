@@ -1,0 +1,16 @@
+{
+  "summary": "0 MENU CARDS",
+  "status": "",
+  "controls": {
+    "clear": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
