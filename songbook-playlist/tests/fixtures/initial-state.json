@@ -1,0 +1,26 @@
+{
+  "summary": "4 SONGS",
+  "status": "",
+  "controls": {
+    "song": {
+      "value": "Morning Tide",
+      "checked": null,
+      "disabled": false
+    },
+    "slot": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "move": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
