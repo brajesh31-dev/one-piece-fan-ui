@@ -1,0 +1,18 @@
+{
+  "slug": "deck-bunting",
+  "title": "Deck Bunting",
+  "category": "Crew",
+  "description": "Design decorative pennants for a fictional celebration, adjusting count and alternating colors.",
+  "package": "@brajesh31-dev/one-piece-deck-bunting",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "deck-bunting.css",
+  "script": "deck-bunting.js",
+  "art": "assets/deck-bunting.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
