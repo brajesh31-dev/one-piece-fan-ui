@@ -1,0 +1,95 @@
+{
+  "component": "songbook-playlist",
+  "controls": [
+    {
+      "id": "song",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Song",
+      "value": "Morning Tide",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Morning Tide",
+          "label": "Morning Tide"
+        },
+        {
+          "value": "Paper Moon",
+          "label": "Paper Moon"
+        },
+        {
+          "value": "Orchard Bells",
+          "label": "Orchard Bells"
+        },
+        {
+          "value": "Harbor Waltz",
+          "label": "Harbor Waltz"
+        }
+      ]
+    },
+    {
+      "id": "slot",
+      "tag": "select",
+      "type": "select-one",
+      "label": "New slot",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "1"
+        },
+        {
+          "value": "1",
+          "label": "2"
+        },
+        {
+          "value": "2",
+          "label": "3"
+        },
+        {
+          "value": "3",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "tag": "button",
+      "type": "submit",
+      "label": "Move song",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export list",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
