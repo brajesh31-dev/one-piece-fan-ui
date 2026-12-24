@@ -1,0 +1,60 @@
+{
+  "component": "souvenir-tally",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Souvenir",
+      "value": "Paper charm",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Paper charm",
+          "label": "Paper charm"
+        },
+        {
+          "value": "Shell card",
+          "label": "Shell card"
+        },
+        {
+          "value": "Cloth pennant",
+          "label": "Cloth pennant"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add one",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "remove",
+      "tag": "button",
+      "type": "submit",
+      "label": "Remove one",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
