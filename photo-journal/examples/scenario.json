@@ -1,0 +1,20 @@
+{
+  "component": "photo-journal",
+  "title": "Photo Journal",
+  "description": "Save the initial sample Market postcards caption and filter to garden; the entry remains saved.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "garden"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0/1 ENTRIES"
+  }
+}
