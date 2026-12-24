@@ -1,0 +1,21 @@
+{
+  "summary": "3 AVAILABLE",
+  "status": "",
+  "controls": {
+    "book": {
+      "value": "Island poems",
+      "checked": null,
+      "disabled": false
+    },
+    "person": {
+      "value": "Robin",
+      "checked": null,
+      "disabled": false
+    },
+    "lend": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
