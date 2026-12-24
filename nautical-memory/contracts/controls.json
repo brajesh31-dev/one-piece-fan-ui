@@ -1,0 +1,19 @@
+{
+  "component": "nautical-memory",
+  "controls": [
+    {
+      "id": "restart",
+      "tag": "button",
+      "type": "submit",
+      "label": "Restart game",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
