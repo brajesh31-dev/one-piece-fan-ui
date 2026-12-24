@@ -1,0 +1,18 @@
+{
+  "slug": "shell-catalog",
+  "title": "Shell Catalog",
+  "category": "Postcards",
+  "description": "Catalog imaginary shell specimens by name, prevent duplicates, and export the local catalog.",
+  "package": "@brajesh31-dev/one-piece-shell-catalog",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shell-catalog.css",
+  "script": "shell-catalog.js",
+  "art": "assets/shell-catalog.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
