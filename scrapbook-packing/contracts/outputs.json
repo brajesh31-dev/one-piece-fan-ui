@@ -1,0 +1,25 @@
+{
+  "component": "scrapbook-packing",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "meter",
+      "tag": "progress",
+      "role": null
+    },
+    {
+      "id": "list",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
