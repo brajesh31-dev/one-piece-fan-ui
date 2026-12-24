@@ -1,0 +1,26 @@
+{
+  "summary": "0 LABELLED ITEMS",
+  "status": "",
+  "controls": {
+    "name": {
+      "value": "Tea",
+      "checked": null,
+      "disabled": false
+    },
+    "shelf": {
+      "value": "Upper",
+      "checked": null,
+      "disabled": false
+    },
+    "count": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
