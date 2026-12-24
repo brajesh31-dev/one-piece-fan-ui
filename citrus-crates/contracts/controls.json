@@ -1,0 +1,33 @@
+{
+  "component": "citrus-crates",
+  "controls": [
+    {
+      "id": "tokens",
+      "tag": "input",
+      "type": "number",
+      "label": "Citrus tokens",
+      "value": "17",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "120",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "capacity",
+      "tag": "input",
+      "type": "number",
+      "label": "Slots per crate",
+      "value": "6",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "12",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
