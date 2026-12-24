@@ -1,0 +1,26 @@
+{
+  "summary": "4 SWATCHES",
+  "status": "",
+  "controls": {
+    "slot": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#b44b3b",
+      "checked": null,
+      "disabled": false
+    },
+    "set": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "swap": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
