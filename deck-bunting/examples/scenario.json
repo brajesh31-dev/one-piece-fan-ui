@@ -1,0 +1,21 @@
+{
+  "component": "deck-bunting",
+  "title": "Deck Bunting",
+  "description": "Preview nine pennants and set the alternating first color.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "9"
+    },
+    {
+      "kind": "value",
+      "selector": "#first",
+      "value": "#ffcc00"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "9 PENNANTS"
+  }
+}
