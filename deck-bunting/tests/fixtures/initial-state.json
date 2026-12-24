@@ -1,0 +1,21 @@
+{
+  "summary": "6 PENNANTS",
+  "status": "",
+  "controls": {
+    "count": {
+      "value": "6",
+      "checked": null,
+      "disabled": false
+    },
+    "first": {
+      "value": "#b44b3b",
+      "checked": null,
+      "disabled": false
+    },
+    "second": {
+      "value": "#226b98",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
