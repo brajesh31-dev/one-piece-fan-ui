@@ -1,0 +1,88 @@
+{
+  "component": "galley-tickets",
+  "controls": [
+    {
+      "id": "dish",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Imaginary order",
+      "value": "Tea",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Tea",
+          "label": "Tea"
+        },
+        {
+          "value": "Fruit",
+          "label": "Fruit"
+        },
+        {
+          "value": "Toast",
+          "label": "Toast"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": false,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add ticket",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "serve",
+      "tag": "button",
+      "type": "submit",
+      "label": "Complete first",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo completion",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
