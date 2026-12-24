@@ -1,0 +1,21 @@
+{
+  "summary": "CIRCLE SEAL",
+  "status": "",
+  "controls": {
+    "mono": {
+      "value": "OP",
+      "checked": null,
+      "disabled": false
+    },
+    "shape": {
+      "value": "Circle",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#b44b3b",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
