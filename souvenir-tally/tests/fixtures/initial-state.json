@@ -1,0 +1,21 @@
+{
+  "summary": "3 SOUVENIRS",
+  "status": "",
+  "controls": {
+    "item": {
+      "value": "Paper charm",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "remove": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
