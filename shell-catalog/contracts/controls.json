@@ -1,0 +1,74 @@
+{
+  "component": "shell-catalog",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "type": "text",
+      "label": "Sample shell",
+      "value": "Spiral",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "color",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Color",
+      "value": "Cream",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Cream",
+          "label": "Cream"
+        },
+        {
+          "value": "Rose",
+          "label": "Rose"
+        },
+        {
+          "value": "Blue",
+          "label": "Blue"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add shell",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export shells",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
