@@ -1,0 +1,74 @@
+{
+  "component": "pantry-shelf",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "type": "text",
+      "label": "Item label",
+      "value": "Tea",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "shelf",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Shelf",
+      "value": "Upper",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Upper",
+          "label": "Upper"
+        },
+        {
+          "value": "Middle",
+          "label": "Middle"
+        },
+        {
+          "value": "Lower",
+          "label": "Lower"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "number",
+      "label": "Count",
+      "value": "2",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "50",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add label",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
