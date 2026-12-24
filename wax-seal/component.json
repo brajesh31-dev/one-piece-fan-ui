@@ -1,0 +1,18 @@
+{
+  "slug": "wax-seal",
+  "title": "Wax Seal",
+  "category": "Postcards",
+  "description": "Design an original decorative wax seal with a short monogram, shape and color; no official symbol.",
+  "package": "@brajesh31-dev/one-piece-wax-seal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "wax-seal.css",
+  "script": "wax-seal.js",
+  "art": "assets/wax-seal.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
