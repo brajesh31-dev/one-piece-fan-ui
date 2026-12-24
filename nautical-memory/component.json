@@ -1,0 +1,18 @@
+{
+  "slug": "nautical-memory",
+  "title": "Nautical Memory",
+  "category": "Craft",
+  "description": "Match four pairs of original nautical postcard motifs, including a keyboard-friendly restart and attempt count.",
+  "package": "@brajesh31-dev/one-piece-nautical-memory",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "nautical-memory.css",
+  "script": "nautical-memory.js",
+  "art": "assets/nautical-memory.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
