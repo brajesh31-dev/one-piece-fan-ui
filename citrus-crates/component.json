@@ -1,0 +1,18 @@
+{
+  "slug": "citrus-crates",
+  "title": "Citrus Crates",
+  "category": "Galley",
+  "description": "Adjust imaginary crate capacities and count filled crates and spare slots.",
+  "package": "@brajesh31-dev/one-piece-citrus-crates",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "citrus-crates.css",
+  "script": "citrus-crates.js",
+  "art": "assets/citrus-crates.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
