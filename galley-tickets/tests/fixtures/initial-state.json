@@ -1,0 +1,31 @@
+{
+  "summary": "0 WAITING",
+  "status": "",
+  "controls": {
+    "dish": {
+      "value": "Tea",
+      "checked": null,
+      "disabled": false
+    },
+    "first": {
+      "value": "on",
+      "checked": false,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "serve": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
