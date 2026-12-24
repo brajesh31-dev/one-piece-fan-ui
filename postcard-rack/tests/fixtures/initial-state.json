@@ -1,0 +1,16 @@
+{
+  "summary": "4 POSTCARDS",
+  "status": "",
+  "controls": {
+    "scene": {
+      "value": "All",
+      "checked": null,
+      "disabled": false
+    },
+    "favorites": {
+      "value": "on",
+      "checked": false,
+      "disabled": false
+    }
+  }
+}
