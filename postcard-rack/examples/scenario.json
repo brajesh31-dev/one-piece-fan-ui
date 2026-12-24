@@ -1,0 +1,24 @@
+{
+  "component": "postcard-rack",
+  "title": "Postcard Rack",
+  "description": "Save Blue Harbor and turn on Harbor plus favorites-only filtering.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#rack button:first-of-type"
+    },
+    {
+      "kind": "value",
+      "selector": "#scene",
+      "value": "Harbor"
+    },
+    {
+      "kind": "click",
+      "selector": "#favorites"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 POSTCARDS"
+  }
+}
