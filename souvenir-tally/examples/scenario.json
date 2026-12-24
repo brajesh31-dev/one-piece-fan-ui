@@ -1,0 +1,20 @@
+{
+  "component": "souvenir-tally",
+  "title": "Souvenir Tally",
+  "description": "Add a cloth pennant to the initial three fictional souvenirs.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#item",
+      "value": "Cloth pennant"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "4 SOUVENIRS"
+  }
+}
