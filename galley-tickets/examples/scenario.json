@@ -1,0 +1,32 @@
+{
+  "component": "galley-tickets",
+  "title": "Galley Tickets",
+  "description": "Insert a priority Fruit ticket and serve the front, leaving one waiting.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#dish",
+      "value": "Fruit"
+    },
+    {
+      "kind": "click",
+      "selector": "#first"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#serve"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 WAITING"
+  }
+}
