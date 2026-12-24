@@ -1,0 +1,21 @@
+{
+  "component": "wax-seal",
+  "title": "Wax Seal",
+  "description": "Switch to a square decorative seal and enter the ABC monogram.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#shape",
+      "value": "Square"
+    },
+    {
+      "kind": "value",
+      "selector": "#mono",
+      "value": "ABC"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "SQUARE SEAL"
+  }
+}
