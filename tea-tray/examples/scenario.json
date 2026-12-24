@@ -1,0 +1,15 @@
+{
+  "component": "tea-tray",
+  "title": "Tea Tray",
+  "description": "Place the selected color in the currently empty second position.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Tray slot 2 empty\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "3/6 CUPS"
+  }
+}
