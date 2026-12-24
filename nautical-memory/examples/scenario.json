@@ -1,0 +1,19 @@
+{
+  "component": "nautical-memory",
+  "title": "Nautical Memory",
+  "description": "Reveal the fixed matching Shell pair and verify one completed attempt.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Card 1\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Card 6\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 PAIRS · 1 MOVES"
+  }
+}
