@@ -1,0 +1,73 @@
+{
+  "component": "book-lending",
+  "controls": [
+    {
+      "id": "book",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Book",
+      "value": "Island poems",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Island poems",
+          "label": "Island poems"
+        },
+        {
+          "value": "Ocean sketches",
+          "label": "Ocean sketches"
+        },
+        {
+          "value": "Galley stories",
+          "label": "Galley stories"
+        }
+      ]
+    },
+    {
+      "id": "person",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Borrower",
+      "value": "Robin",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Robin",
+          "label": "Robin"
+        },
+        {
+          "value": "Usopp",
+          "label": "Usopp"
+        },
+        {
+          "value": "Chopper",
+          "label": "Chopper"
+        }
+      ]
+    },
+    {
+      "id": "lend",
+      "tag": "button",
+      "type": "submit",
+      "label": "Lend title",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
