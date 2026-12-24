@@ -1,0 +1,18 @@
+{
+  "slug": "sail-swatch",
+  "title": "Sail Swatch",
+  "category": "Craft",
+  "description": "Preview an original decorative fabric swatch with colors, pattern and border choices. Not functional sail design or navigation advice.",
+  "package": "@brajesh31-dev/one-piece-sail-swatch",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "sail-swatch.css",
+  "script": "sail-swatch.js",
+  "art": "assets/sail-swatch.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
