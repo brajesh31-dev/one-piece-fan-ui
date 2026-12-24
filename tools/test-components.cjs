@@ -1,3 +1,88 @@
-const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs/promises'),{pathToFileURL}=require('node:url');const {chromium}=require(process.env.PLAYWRIGHT_MODULE||path.resolve(__dirname,'test-runtime/node_modules/playwright'));
-const tests=require('../package.json').files.filter(x=>require('node:fs').existsSync(path.join(__dirname,'../',x,'component.json'))).map(x=>require('../'+x+'/tests/interaction.cjs'));
-(async()=>{const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE}:{})});let failures=[];try{for(const {name,run} of tests){if(process.env.TEST_ONLY&&!process.env.TEST_ONLY.split(',').includes(name))continue;for(const width of [930,390,320]){let page;try{page=await browser.newPage({viewport:{width,height:900},reducedMotion:width===320?'reduce':'no-preference',acceptDownloads:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(pathToFileURL(path.resolve(process.env.COMPONENT_ROOT||path.resolve(__dirname,'..'),name,'index.html')).href);assert.equal(await page.locator('img').evaluate(async i=>{await i.decode();return i.naturalWidth>0}),true);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'horizontal overflow at '+width);const downloadFile=async(button,filename)=>{const [dl]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:button}).click()]);assert.equal(dl.suggestedFilename(),filename);return fs.readFile(await dl.path(),'utf8')};await run(page,downloadFile);assert.deepEqual(errors,[]);await page.screenshot({path:'/tmp/one-piece-'+name+'-'+width+'.png',fullPage:true});console.log(name,'PASS',width)}catch(e){console.error(name,width,e);failures.push(name+' '+width)}finally{await page?.close()}}}}finally{await browser.close()}if(failures.length){console.error('FAILED:',failures.join(', '));process.exitCode=1}else console.log('Every requested component passed.');})().catch(e=>{console.error(e);process.exitCode=1});
+const assert = require('node:assert/strict'),
+  path = require('node:path'),
+  fs = require('node:fs/promises'),
+  { pathToFileURL } = require('node:url');
+const { chromium } = require(
+  process.env.PLAYWRIGHT_MODULE || path.resolve(__dirname, 'test-runtime/node_modules/playwright')
+);
+const tests = require('../package.json')
+  .files.filter((x) =>
+    require('node:fs').existsSync(path.join(__dirname, '../', x, 'component.json'))
+  )
+  .map((x) => require('../' + x + '/tests/interaction.cjs'));
+(async () => {
+  const browser = await chromium.launch({
+    headless: true,
+    ...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE
+      ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE }
+      : {})
+  });
+  let failures = [];
+  try {
+    for (const { name, run } of tests) {
+      if (process.env.TEST_ONLY && !process.env.TEST_ONLY.split(',').includes(name)) continue;
+      for (const width of [930, 390, 320]) {
+        let page;
+        try {
+          page = await browser.newPage({
+            viewport: { width, height: 900 },
+            reducedMotion: width === 320 ? 'reduce' : 'no-preference',
+            acceptDownloads: true
+          });
+          const errors = [];
+          page.on('pageerror', (e) => errors.push(e.message));
+          await page.goto(
+            pathToFileURL(
+              path.resolve(
+                process.env.COMPONENT_ROOT || path.resolve(__dirname, '..'),
+                name,
+                'index.html'
+              )
+            ).href
+          );
+          assert.equal(
+            await page.locator('img').evaluate(async (i) => {
+              await i.decode();
+              return i.naturalWidth > 0;
+            }),
+            true
+          );
+          assert.equal(
+            await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+            true,
+            'horizontal overflow at ' + width
+          );
+          const downloadFile = async (button, filename) => {
+            const [dl] = await Promise.all([
+              page.waitForEvent('download'),
+              page.getByRole('button', { name: button }).click()
+            ]);
+            assert.equal(dl.suggestedFilename(), filename);
+            return fs.readFile(await dl.path(), 'utf8');
+          };
+          await run(page, downloadFile);
+          assert.deepEqual(errors, []);
+          await page.screenshot({
+            path: '/tmp/one-piece-' + name + '-' + width + '.png',
+            fullPage: true
+          });
+          console.log(name, 'PASS', width);
+        } catch (e) {
+          console.error(name, width, e);
+          failures.push(name + ' ' + width);
+        } finally {
+          await page?.close();
+        }
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+  if (failures.length) {
+    console.error('FAILED:', failures.join(', '));
+    process.exitCode = 1;
+  } else console.log('Every requested component passed.');
+})().catch((e) => {
+  console.error(e);
+  process.exitCode = 1;
+});
