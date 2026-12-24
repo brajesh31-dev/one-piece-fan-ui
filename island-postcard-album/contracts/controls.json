@@ -1,0 +1,175 @@
+{
+  "component": "island-postcard-album",
+  "controls": [
+    {
+      "id": "position",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Move selected postcard to",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Slot 1"
+        },
+        {
+          "value": "1",
+          "label": "Slot 2"
+        },
+        {
+          "value": "2",
+          "label": "Slot 3"
+        },
+        {
+          "value": "3",
+          "label": "Slot 4"
+        },
+        {
+          "value": "4",
+          "label": "Slot 5"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "tag": "button",
+      "type": "submit",
+      "label": "Move postcard",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "caption",
+      "tag": "input",
+      "type": "text",
+      "label": "Caption",
+      "value": "Windmill Meadow",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "save-caption",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save caption",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "layout",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Album format",
+      "value": "grid",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grid"
+        },
+        {
+          "value": "strip",
+          "label": "Strip"
+        }
+      ]
+    },
+    {
+      "id": "bookmark-name",
+      "tag": "input",
+      "type": "text",
+      "label": "Bookmark name",
+      "value": "Voyage 1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "bookmark",
+      "tag": "button",
+      "type": "submit",
+      "label": "Bookmark album",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "bookmarks",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Saved bookmarks",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": []
+    },
+    {
+      "id": "restore",
+      "tag": "button",
+      "type": "submit",
+      "label": "Restore bookmark",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo edit",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
