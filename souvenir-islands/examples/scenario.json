@@ -1,0 +1,15 @@
+{
+  "component": "souvenir-islands",
+  "title": "Souvenir Islands",
+  "description": "Toggle the Meadow collectible on the decorative fictional chart.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#islands button:first-of-type"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 COLLECTED"
+  }
+}
