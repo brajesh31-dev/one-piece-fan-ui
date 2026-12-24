@@ -1,0 +1,18 @@
+{
+  "slug": "island-index",
+  "title": "Island Index",
+  "category": "Postcards",
+  "description": "Sort fictional postcard groups by island name or collection size, with a live search.",
+  "package": "@brajesh31-dev/one-piece-island-index",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "island-index.css",
+  "script": "island-index.js",
+  "art": "assets/island-index.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
