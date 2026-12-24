@@ -1,0 +1,47 @@
+{
+  "component": "recipe-card-tokens",
+  "controls": [
+    {
+      "id": "sets",
+      "tag": "input",
+      "type": "number",
+      "label": "Card sets",
+      "value": "2",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "20",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "citrus",
+      "tag": "input",
+      "type": "number",
+      "label": "Citrus stickers per set",
+      "value": "3",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "12",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "tea",
+      "tag": "input",
+      "type": "number",
+      "label": "Tea stickers per set",
+      "value": "2",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "12",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
