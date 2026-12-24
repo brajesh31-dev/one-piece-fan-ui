@@ -1,0 +1,18 @@
+{
+  "slug": "island-postcard-album",
+  "title": "Island Postcard Album",
+  "category": "Postcards",
+  "description": "Arrange five original island postcard illustrations into a numbered album, choose a layout, edit captions, preserve a named bookmark and undo album edits.",
+  "package": "@brajesh31-dev/one-piece-island-postcard-album",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "island-postcard-album.css",
+  "script": "island-postcard-album.js",
+  "art": "assets/island-postcard-album.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
