@@ -1,0 +1,29 @@
+{
+  "component": "crew-roles",
+  "title": "Crew Roles",
+  "description": "Assign the first member and then Nami to a different role.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#assign"
+    },
+    {
+      "kind": "value",
+      "selector": "#member",
+      "value": "Nami"
+    },
+    {
+      "kind": "value",
+      "selector": "#role",
+      "value": "Songbook keeper"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 ASSIGNED"
+  }
+}
