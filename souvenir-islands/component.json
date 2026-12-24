@@ -1,0 +1,18 @@
+{
+  "slug": "souvenir-islands",
+  "title": "Souvenir Islands",
+  "category": "Craft",
+  "description": "Mark collectible souvenir icons on a decorative fictional island chart; this is not a route planner or real navigation map.",
+  "package": "@brajesh31-dev/one-piece-souvenir-islands",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "souvenir-islands.css",
+  "script": "souvenir-islands.js",
+  "art": "assets/souvenir-islands.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
