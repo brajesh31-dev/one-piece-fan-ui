@@ -1,0 +1,21 @@
+{
+  "summary": "POSTER READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Harbor Lights",
+      "checked": null,
+      "disabled": false
+    },
+    "sub": {
+      "value": "Paper lantern evening",
+      "checked": null,
+      "disabled": false
+    },
+    "theme": {
+      "value": "Day",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
