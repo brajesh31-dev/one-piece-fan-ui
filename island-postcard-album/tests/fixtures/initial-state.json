@@ -1,0 +1,56 @@
+{
+  "summary": "5/5 UNIQUE · GRID",
+  "status": "",
+  "controls": {
+    "position": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "move": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "caption": {
+      "value": "Windmill Meadow",
+      "checked": null,
+      "disabled": false
+    },
+    "save-caption": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "layout": {
+      "value": "grid",
+      "checked": null,
+      "disabled": false
+    },
+    "bookmark-name": {
+      "value": "Voyage 1",
+      "checked": null,
+      "disabled": false
+    },
+    "bookmark": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "bookmarks": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "restore": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
