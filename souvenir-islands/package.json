@@ -9,11 +9,19 @@
     "souvenir-islands.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/one-piece-fan-ui.git",
     "directory": "souvenir-islands"
-  }
+  },
+  "private": true
 }
