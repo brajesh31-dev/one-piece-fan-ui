@@ -1,0 +1,19 @@
+{
+  "component": "galley-menu",
+  "title": "Galley Menu",
+  "description": "Select Citrus plate and Tea tray; count the two fictional cards.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#menu button:nth-child(1)"
+    },
+    {
+      "kind": "click",
+      "selector": "#menu button:nth-child(2)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 MENU CARDS"
+  }
+}
