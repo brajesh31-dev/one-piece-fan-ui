@@ -1,0 +1,19 @@
+{
+  "component": "shell-catalog",
+  "title": "Shell Catalog",
+  "description": "Add the fictional Spiral specimen twice; the duplicate is rejected.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 SHELLS"
+  }
+}
