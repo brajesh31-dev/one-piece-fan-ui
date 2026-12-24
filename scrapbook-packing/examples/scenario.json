@@ -1,0 +1,19 @@
+{
+  "component": "scrapbook-packing",
+  "title": "Scrapbook Packing",
+  "description": "Check a stationery item and use Pack all to select all five.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#list input:nth-of-type(1)"
+    },
+    {
+      "kind": "click",
+      "selector": "#pack"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5/5 PACKED"
+  }
+}
