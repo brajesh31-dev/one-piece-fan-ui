@@ -1,0 +1,24 @@
+{
+  "component": "coastal-palette",
+  "title": "Coastal Palette",
+  "description": "Replace the first swatch then swap it with the second.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#color",
+      "value": "#008877"
+    },
+    {
+      "kind": "click",
+      "selector": "#set"
+    },
+    {
+      "kind": "click",
+      "selector": "#swap"
+    }
+  ],
+  "expected": {
+    "selector": "#hex",
+    "text": "#b44b3b · #008877 · #dca53e · #fff8e4"
+  }
+}
