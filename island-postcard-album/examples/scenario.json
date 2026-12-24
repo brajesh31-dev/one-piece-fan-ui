@@ -1,0 +1,29 @@
+{
+  "component": "island-postcard-album",
+  "title": "Island Postcard Album",
+  "description": "Move Lantern Festival to the first folio and switch to strip layout; all five postcard identities remain unique.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Select Lantern Festival\"]"
+    },
+    {
+      "kind": "value",
+      "selector": "#position",
+      "value": "0"
+    },
+    {
+      "kind": "click",
+      "selector": "#move"
+    },
+    {
+      "kind": "value",
+      "selector": "#layout",
+      "value": "strip"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5/5 UNIQUE · STRIP"
+  }
+}
