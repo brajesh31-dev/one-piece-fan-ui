@@ -1,0 +1,56 @@
+{
+  "component": "wax-seal",
+  "controls": [
+    {
+      "id": "mono",
+      "tag": "input",
+      "type": "text",
+      "label": "Monogram",
+      "value": "OP",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "shape",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Shape",
+      "value": "Circle",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Circle",
+          "label": "Circle"
+        },
+        {
+          "value": "Square",
+          "label": "Square"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Wax color",
+      "value": "#b44b3b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
