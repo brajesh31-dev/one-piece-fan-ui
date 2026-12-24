@@ -1,0 +1,20 @@
+{
+  "component": "wax-seal",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "seal",
+      "tag": "svg",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
