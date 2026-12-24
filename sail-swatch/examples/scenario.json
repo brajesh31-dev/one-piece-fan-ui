@@ -1,0 +1,21 @@
+{
+  "component": "sail-swatch",
+  "title": "Sail Swatch",
+  "description": "Change only the decorative pattern and its first color.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#motif",
+      "value": "Check"
+    },
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "#ffcc00"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "CHECK SWATCH"
+  }
+}
