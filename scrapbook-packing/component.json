@@ -1,0 +1,18 @@
+{
+  "slug": "scrapbook-packing",
+  "title": "Scrapbook Packing",
+  "category": "Crew",
+  "description": "Check off imaginary stationery supplies and calculate the number packed in a paper travel scrapbook.",
+  "package": "@brajesh31-dev/one-piece-scrapbook-packing",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scrapbook-packing.css",
+  "script": "scrapbook-packing.js",
+  "art": "assets/scrapbook-packing.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
