@@ -1,0 +1,21 @@
+{
+  "component": "harbor-festival-poster",
+  "title": "Harbor Festival Poster",
+  "description": "Edit the poster headline and switch to Night theme.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Lantern Night"
+    },
+    {
+      "kind": "value",
+      "selector": "#theme",
+      "value": "Night"
+    }
+  ],
+  "expected": {
+    "selector": "#title-out",
+    "text": "Lantern Night"
+  }
+}
