@@ -1,0 +1,18 @@
+{
+  "slug": "photo-journal",
+  "title": "Photo Journal",
+  "category": "Craft",
+  "description": "Record a fictional illustrated album entry with date, caption and category, search saved entries, and export the complete archive.",
+  "package": "@brajesh31-dev/one-piece-photo-journal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-journal.css",
+  "script": "photo-journal.js",
+  "art": "assets/photo-journal.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
