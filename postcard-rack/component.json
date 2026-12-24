@@ -1,0 +1,18 @@
+{
+  "slug": "postcard-rack",
+  "title": "Postcard Rack",
+  "category": "Postcards",
+  "description": "Filter an imaginary rack of collected postcards by scene and saved favorites.",
+  "package": "@brajesh31-dev/one-piece-postcard-rack",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "postcard-rack.css",
+  "script": "postcard-rack.js",
+  "art": "assets/postcard-rack.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
