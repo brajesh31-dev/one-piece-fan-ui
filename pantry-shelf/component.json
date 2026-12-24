@@ -1,0 +1,18 @@
+{
+  "slug": "pantry-shelf",
+  "title": "Pantry Shelf",
+  "category": "Galley",
+  "description": "Organize fictional pantry labels by shelf and quantities, preventing duplicate item names. Stock labels only.",
+  "package": "@brajesh31-dev/one-piece-pantry-shelf",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "pantry-shelf.css",
+  "script": "pantry-shelf.js",
+  "art": "assets/pantry-shelf.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
