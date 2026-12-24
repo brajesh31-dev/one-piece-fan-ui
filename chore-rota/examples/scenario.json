@@ -1,0 +1,29 @@
+{
+  "component": "chore-rota",
+  "title": "Chore Rota",
+  "description": "Place the first fictional chore and Robin in a separate time slot.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#slot",
+      "value": "Midday"
+    },
+    {
+      "kind": "value",
+      "selector": "#member",
+      "value": "Robin"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/3 SLOTS"
+  }
+}
