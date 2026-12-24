@@ -1,0 +1,18 @@
+{
+  "slug": "galley-tickets",
+  "title": "Galley Tickets",
+  "category": "Galley",
+  "description": "Manage sample galley order tickets, with priority insertion, first ticket completion and undo.",
+  "package": "@brajesh31-dev/one-piece-galley-tickets",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "galley-tickets.css",
+  "script": "galley-tickets.js",
+  "art": "assets/galley-tickets.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
