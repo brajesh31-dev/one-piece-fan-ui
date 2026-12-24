@@ -1,0 +1,18 @@
+{
+  "slug": "crew-roles",
+  "title": "Crew Roles",
+  "category": "Crew",
+  "description": "Assign imaginary crew members to peaceful creative roles, one role per member, with unique assignment validation.",
+  "package": "@brajesh31-dev/one-piece-crew-roles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "crew-roles.css",
+  "script": "crew-roles.js",
+  "art": "assets/crew-roles.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
