@@ -1,0 +1,26 @@
+{
+  "summary": "0 SHELLS",
+  "status": "",
+  "controls": {
+    "name": {
+      "value": "Spiral",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "Cream",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
