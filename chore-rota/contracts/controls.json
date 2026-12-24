@@ -1,0 +1,100 @@
+{
+  "component": "chore-rota",
+  "controls": [
+    {
+      "id": "slot",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Slot",
+      "value": "Morning",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Morning",
+          "label": "Morning"
+        },
+        {
+          "value": "Midday",
+          "label": "Midday"
+        },
+        {
+          "value": "Afternoon",
+          "label": "Afternoon"
+        }
+      ]
+    },
+    {
+      "id": "member",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Member",
+      "value": "Nami",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Nami",
+          "label": "Nami"
+        },
+        {
+          "value": "Robin",
+          "label": "Robin"
+        },
+        {
+          "value": "Chopper",
+          "label": "Chopper"
+        }
+      ]
+    },
+    {
+      "id": "chore",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Chore",
+      "value": "Postcards",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Postcards",
+          "label": "Postcards"
+        },
+        {
+          "value": "Tea tray",
+          "label": "Tea tray"
+        },
+        {
+          "value": "Songbook",
+          "label": "Songbook"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Schedule chore",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
