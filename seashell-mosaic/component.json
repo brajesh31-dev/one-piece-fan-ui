@@ -1,0 +1,18 @@
+{
+  "slug": "seashell-mosaic",
+  "title": "Seashell Mosaic",
+  "category": "Craft",
+  "description": "Create a 4×4 original shell mosaic with optional mirror pairing and undo.",
+  "package": "@brajesh31-dev/one-piece-seashell-mosaic",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "seashell-mosaic.css",
+  "script": "seashell-mosaic.js",
+  "art": "assets/seashell-mosaic.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
