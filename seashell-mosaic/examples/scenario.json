@@ -1,0 +1,15 @@
+{
+  "component": "seashell-mosaic",
+  "title": "Seashell Mosaic",
+  "description": "Place one cream tile with mirror enabled; its paired tile fills.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Tile 1 empty\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/16 TILES"
+  }
+}
