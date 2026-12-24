@@ -1,0 +1,21 @@
+{
+  "component": "island-index",
+  "title": "Island Index",
+  "description": "Sort by count and search snow; only Snowy Harbor remains.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sort",
+      "value": "count"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "snow"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 ISLANDS"
+  }
+}
