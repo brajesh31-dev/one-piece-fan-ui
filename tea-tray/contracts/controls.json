@@ -1,0 +1,50 @@
+{
+  "component": "tea-tray",
+  "controls": [
+    {
+      "id": "cup",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Cup decoration",
+      "value": "blue",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "blue",
+          "label": "Ocean blue"
+        },
+        {
+          "value": "red",
+          "label": "Vermilion"
+        },
+        {
+          "value": "gold",
+          "label": "Gold"
+        },
+        {
+          "value": "",
+          "label": "Empty"
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear tray",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
