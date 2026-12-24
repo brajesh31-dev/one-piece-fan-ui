@@ -1,0 +1,20 @@
+{
+  "component": "songbook-playlist",
+  "title": "Songbook Playlist",
+  "description": "Move the fictional title Harbor Waltz to the first slot; four titles remain.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#song",
+      "value": "Harbor Waltz"
+    },
+    {
+      "kind": "click",
+      "selector": "#move"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "4 SONGS"
+  }
+}
