@@ -1,0 +1,18 @@
+{
+  "slug": "souvenir-tally",
+  "title": "Souvenir Tally",
+  "category": "Postcards",
+  "description": "Record quantities in fictional market souvenir categories, with adjustable counts and an overall total.",
+  "package": "@brajesh31-dev/one-piece-souvenir-tally",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "souvenir-tally.css",
+  "script": "souvenir-tally.js",
+  "art": "assets/souvenir-tally.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
