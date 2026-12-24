@@ -1,0 +1,60 @@
+{
+  "component": "sail-swatch",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "type": "color",
+      "label": "Color A",
+      "value": "#226b98",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "type": "color",
+      "label": "Color B",
+      "value": "#b44b3b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "motif",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Motif",
+      "value": "Stripe",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Stripe",
+          "label": "Stripe"
+        },
+        {
+          "value": "Check",
+          "label": "Check"
+        },
+        {
+          "value": "Dots",
+          "label": "Dots"
+        }
+      ]
+    }
+  ]
+}
