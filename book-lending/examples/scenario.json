@@ -1,0 +1,19 @@
+{
+  "component": "book-lending",
+  "title": "Book Lending",
+  "description": "Lend Island poems once; attempting the same title again leaves counts unchanged.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#lend"
+    },
+    {
+      "kind": "click",
+      "selector": "#lend"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 AVAILABLE"
+  }
+}
