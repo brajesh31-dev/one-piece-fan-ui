@@ -1,0 +1,16 @@
+{
+  "component": "citrus-crates",
+  "title": "Citrus Crates",
+  "description": "Divide twelve paper tokens into imaginary six-slot crates.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#tokens",
+      "value": "12"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 CRATES · 0 FREE SLOTS"
+  }
+}
