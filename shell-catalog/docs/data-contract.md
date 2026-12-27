@@ -30,3 +30,7 @@ Array of name/color pairs; trims names, rejects blank or case-insensitive existi
 | Example expected text | 1 SHELLS |
 
 shell-catalog.json array of {name,color}; no specimen or location data. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Trim nonempty name, case-insensitive uniqueness regardless color. Reject invalid/duplicate without mutation. Remove exact row; accepted Add leaves input and previous error status. Explicit Export enabled only nonempty writes local array name/color; no actual classification/export performed. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
