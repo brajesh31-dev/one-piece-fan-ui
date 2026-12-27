@@ -13,7 +13,7 @@ npm pack ./recipe-card-tokens --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-one-piece-recipe-card-tokens-0.1.0.tgz
 ```
 
-For the code-only GitHub Packages edition, see [installation](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md). Once published, authenticate and run:
+For the historical v0.1.0 GitHub Packages edition, see [installation](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md). Subject to actual availability and authenticated access:
 
 ```sh
 npm install @brajesh31-dev/one-piece-recipe-card-tokens@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
@@ -25,4 +25,18 @@ The HTML, CSS and JS are sibling files. Keep their relative paths and asset dire
 
 Three numeric fields: sets integer 1–20; citrus and tea stickers per set integer 0–12. Multiply each by sets and sum; invalid values clear preview.
 
-Serve the repository via loopback HTTP; open `recipe-card-tokens/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `15 STICKERS`. A programmatic assignment alone is not an event. Repeat after Reload panel. Installed archives preserve the sibling file layout under `node_modules/@brajesh31-dev/one-piece-recipe-card-tokens`. Keep illustrations in the same asset paths; use neutral code-only edition for software distribution. No export, recipe or dietary guidance.
+Serve the repository via loopback HTTP; open `recipe-card-tokens/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `15 STICKERS`. A programmatic assignment alone is not an event. Repeat after Reload panel. Historical illustrated local archives preserve the sibling file layout under `node_modules/@brajesh31-dev/one-piece-recipe-card-tokens`. Keep illustrations in the same asset paths in authorized source; historical neutral edition remains distinct. No export, recipe or dietary guidance.
+
+## New strict distribution and native host boundary
+
+Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
+
+Read invalid vs zero summary and actual card existence, maintain input order in compatible markup.
+
+Only after verified publication and authenticated access:
+
+```sh
+npm install @brajesh31-dev/one-piece-recipe-card-tokens@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Advanced integration and edge-state checks](advanced-integration.md) document additional native transitions. The new strict archive omits HTML and example iframe.
