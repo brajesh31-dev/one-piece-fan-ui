@@ -29,3 +29,7 @@ Three numeric fields: sets integer 1–20; citrus and tea stickers per set integ
 | Example expected text | 15 STICKERS |
 
 No export, recipe or dietary guidance. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+DOM numeric input order sets/citrus/tea. All nonnegative integers, sets1–20, sticker counts<=12; blank NaN invalid clears cards, category zero valid with cards. No actual recipes, dietary guidance or food prep. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
