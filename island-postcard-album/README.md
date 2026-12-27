@@ -13,13 +13,13 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-one-pi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md):
+The preserved historical v0.1.0 GitHub Packages coordinate, subject to actual availability and [authentication](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md):
 
 ```sh
 npm install @brajesh31-dev/one-piece-island-postcard-album@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+Historical v0.1.0 neutral-decoration archives are distinct from source. This chapter is held source-only for new strict v0.2.0: exact CSS references fixed original WebP sprite. Historical v0.1.0 artifacts and source gallery remain intact; no new coordinate/public npm submission.
 
 ## Component model and actual behavior
 
@@ -36,3 +36,5 @@ The standalone page retains state only in the current document. The independentl
 Five named buttons use aria-pressed and restore focus after redraw; position is zero-based in select but displayed as numbered folio. Undo disabled when history empty. Restore enabled only when bookmarks exist; selection and bookmark store themselves are not undone.
 
 No export or persistence; reload resets album, bookmarks and history. See [data contract](docs/data-contract.md) for logical state and [integration](docs/integration.md) to embed. Always re-run the real browser scenario after modifying source markup, selectors, default options or styling.
+
+[Advanced native integration](docs/advanced-integration.md) and [independent edge-state fixture](tests/fixtures/edge-state.json) add source-specific observations without changing the original examples/tests.
