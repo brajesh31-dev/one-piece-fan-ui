@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "component": "photo-journal",
+  "scenario": "Neutral local caption: filter visible empty but Export enabled when underlying nonempty; no actual export.",
+  "sourceSha256": "fd516e63d86865c3f6fb5799df2b8dc61b5939059b7b7fbc45113eee2f1959ce",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/0 ENTRIES"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#export",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#caption",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/1 ENTRIES"
+        },
+        {
+          "kind": "value",
+          "selector": "#caption",
+          "expected": ""
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": "different"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 ENTRIES"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#journal .row:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/0 ENTRIES"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
