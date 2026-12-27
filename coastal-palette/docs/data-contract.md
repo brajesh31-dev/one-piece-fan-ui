@@ -31,3 +31,7 @@ Four ordered hex strings. Set replaces selected slot with chosen native color; S
 | Example expected text | #b44b3b · #008877 · #dca53e · #fff8e4 |
 
 No download or external clipboard call. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Four fixed initial swatches. Slot select zero-based, visible 1–4. Selecting slot never synchronizes independent color input. Set writes draft color, Swap exchanges selected and next while selection/color input stays unchanged, disabled last slot. No undo/export/material or contrast certification. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
