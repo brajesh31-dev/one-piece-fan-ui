@@ -31,3 +31,7 @@ Queue of id/name objects, monotonically increasing ID. Add pushes or unshifts de
 | Example expected text | 1 WAITING |
 
 No order submission, payment or export. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Add monotonic fictional ticket IDs, normal append, front prepend (later front ahead of earlier). Complete shifts queue front into completion history; Undo prepends latest completed only, never undoes Add. IDs not reused, duplicates allowed. No real order or service. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
