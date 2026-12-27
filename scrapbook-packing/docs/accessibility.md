@@ -21,3 +21,10 @@ In the sample, `#summary` must expose 5/5 PACKED. Verify that focus remains visi
 Wrapping native labels allow Space and click; text meter supplements progress. No packing plan for real travel.
 
 Try the actual sequence: Check Ribbon: 1/5. Pack all: 5/5. Uncheck one then Clear: 0/5. Inspect focus after every redraw using Tab/Shift+Tab. Repeat at 930, 390 and 320 CSS pixels with reduced-motion preference; check the visible labels and summary while ignoring decorative color/image cues. A responsive keyboard interaction test is not complete assistive technology or WCAG certification. Record a focus or label defect using the actual control name, input value, viewport and expected state.
+
+
+## Source-specific keyboard and state check
+
+Label-wrapped checkboxes persist across individual or bulk updates, with native keyboard and progress value/count. No implicit focus restoration needed for unchanged nodes.
+
+Static inspection does not establish current browser or assistive-technology results.
