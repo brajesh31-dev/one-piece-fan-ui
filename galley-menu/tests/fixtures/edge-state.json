@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "galley-menu",
+  "scenario": "Fixed five cards toggle Set. Clear resets. Export disabled empty; local array current insertion order (unselect/reselect puts last). No real orders/food/dietary recommendations; no new fixture download.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 MENU CARDS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Citrus plate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MENU CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Tea tray"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MENU CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Citrus plate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MENU CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "f6624848d7757fdc30b3698cf2ae1e37399afc0dfcd7fa996f413170ada68f6e"
+}
