@@ -30,3 +30,7 @@ Array of name/shelf/count, trimmed nonempty case-insensitive names unique regard
 | Example expected text | 2 LABELLED ITEMS |
 
 No export or warehouse/food logistics. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Trimmed unique name case-insensitive across all shelves, integer count1–50; invalid duplicate rejected without mutation, accepted Add may leave previous error status. Remove deletes full record not one unit. Summary total counts quantities, not labels. No actual inventory or food handling. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
