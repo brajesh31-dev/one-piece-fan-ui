@@ -1,0 +1,1270 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "a3c77c2a111842842534ed5ff7bfe84940fbfde5",
+  "repo": "brajesh31-dev/one-piece-fan-ui",
+  "version": "0.2.0",
+  "licenseSha256": "84009b97df625f14b0702034b9804e24596cbcf7c3e6bdd90e4f0b7b146b1087",
+  "umbrellaBaseName": "one-piece-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "island-postcard-album",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/island-postcard-album.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "island-postcard-album/island-postcard-album.js": "5d2435517f778aa7a26d44665fadf2b72304671ed2c104642995cc167f6ccac3",
+        "island-postcard-album/island-postcard-album.css": "5eb1fb5c6710524fbbfe20d736435d0b1dfaf9174dc9f7ad131276d1a6893083",
+        "island-postcard-album/types/component.d.ts": "530767cd2d30c7bb224961093fe7ba190c64b3f47886e3dab1976c8fb755878f"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "postcard-rack",
+      "baseName": "one-piece-postcard-rack",
+      "description": "Filter an imaginary rack of collected postcards by scene and saved favorites.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rack",
+          "element": "div"
+        },
+        {
+          "id": "scene",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Harbor"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Winter"
+            }
+          ]
+        },
+        {
+          "id": "favorites",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "postcard-rack/postcard-rack.js": "b64f4337ee127284edf7328130a857895447d81add50ef0d9e606d23ff90f8f4",
+        "postcard-rack/postcard-rack.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "postcard-rack/types/component.d.ts": "91307500e367bedf1955b3d29ff0f9a58075d4521dee8990f7c4bf37adab5d1f"
+      }
+    },
+    {
+      "slug": "souvenir-tally",
+      "baseName": "one-piece-souvenir-tally",
+      "description": "Record quantities in fictional market souvenir categories, with adjustable counts and an overall total.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper charm"
+            },
+            {
+              "value": "Shell card"
+            },
+            {
+              "value": "Cloth pennant"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "souvenir-tally/souvenir-tally.js": "cbde2a57b0b66f11909b23e525200ff92f4662bb533c264fb8b3da06b35045fb",
+        "souvenir-tally/souvenir-tally.css": "ee84f29fc491502d8a72744faecbc73a9b9fe69a259985c0f1d7c6a162690bb5",
+        "souvenir-tally/types/component.d.ts": "8177090cc5b95e4b9599baca2ad5e2861559f062681c7e44dc113d18e4cec6e7"
+      }
+    },
+    {
+      "slug": "island-index",
+      "baseName": "one-piece-island-index",
+      "description": "Sort fictional postcard groups by island name or collection size, with a live search.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "index",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "count"
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "island-index/island-index.js": "7649f46d78bf6b457212f0fc2d2774b175ef6419bb732d3bc79933e83fb47e63",
+        "island-index/island-index.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "island-index/types/component.d.ts": "4e0927f140cf4bf15fbe89a3c11463b7d425ab75407e14f4ced948639a1c6aeb"
+      }
+    },
+    {
+      "slug": "wax-seal",
+      "baseName": "one-piece-wax-seal",
+      "description": "Design an original decorative wax seal with a short monogram, shape and color; no official symbol.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seal",
+          "element": "svg",
+          "viewbox": "0 0 240 160",
+          "aria-label": "Decorative wax seal"
+        },
+        {
+          "id": "mono",
+          "element": "input",
+          "value": "CA",
+          "maxlength": "3"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#b44b3b"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "wax-seal/wax-seal.js": "5886b02b7a76be07eace57135cf0be2c99cf71b78693f2ce4d59a7bffd2f6244",
+        "wax-seal/wax-seal.css": "6096365434169800c16f2d29cf148a5b937497323f8e80bc67d6ac8bb4da3379",
+        "wax-seal/types/component.d.ts": "74cdd45f0f9ae77d088ba2b33cb2e7a4b32d7ca1805dbf1e16cedbc2c9c6741d"
+      }
+    },
+    {
+      "slug": "shell-catalog",
+      "baseName": "one-piece-shell-catalog",
+      "description": "Catalog imaginary shell specimens by name, prevent duplicates, and export the local catalog.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shells",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Spiral",
+          "maxlength": "30"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "Cream"
+            },
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shell-catalog/shell-catalog.js": "6222f11c53b3eecc08c980d7157a9e6c60dec29df644174652fa21822ed2bc8a",
+        "shell-catalog/shell-catalog.css": "6096365434169800c16f2d29cf148a5b937497323f8e80bc67d6ac8bb4da3379",
+        "shell-catalog/types/component.d.ts": "863e98c5d33d868e97d0994dcdbdf81ef89ee2f46e179b65fb84f94e24616919"
+      }
+    },
+    {
+      "slug": "coastal-palette",
+      "baseName": "one-piece-coastal-palette",
+      "description": "Compose a four-color swatch strip for an illustrated coastal sketch, reorder adjacent colors and copy a local hex list.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatches",
+          "element": "div"
+        },
+        {
+          "id": "hex",
+          "element": "div"
+        },
+        {
+          "id": "slot",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#b44b3b"
+        },
+        {
+          "id": "set",
+          "element": "button"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "coastal-palette/coastal-palette.js": "dd9761dd883b8168d8d99fb6d17be583927436264b78c61538e2285cde444c15",
+        "coastal-palette/coastal-palette.css": "d97055de30a008308fc2f698ae678b68be93324c3858f36c19617f9fce75a75d",
+        "coastal-palette/types/component.d.ts": "8fa9679886c58a4b2fc0d35564e610a37d25233295d6a01620f0aa37a5ce2e0e"
+      }
+    },
+    {
+      "slug": "galley-menu",
+      "baseName": "one-piece-galley-menu",
+      "description": "Build an imaginary shared menu by selecting decorative dish cards and calculate the number selected. No dietary advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "menu",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "galley-menu/galley-menu.js": "f6624848d7757fdc30b3698cf2ae1e37399afc0dfcd7fa996f413170ada68f6e",
+        "galley-menu/galley-menu.css": "ee84f29fc491502d8a72744faecbc73a9b9fe69a259985c0f1d7c6a162690bb5",
+        "galley-menu/types/component.d.ts": "0d14e84c07e925ddd040b718199b56c487b238488dae0fddf23158dd023e2dba"
+      }
+    },
+    {
+      "slug": "citrus-crates",
+      "baseName": "one-piece-citrus-crates",
+      "description": "Adjust imaginary crate capacities and count filled crates and spare slots.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "crates",
+          "element": "div"
+        },
+        {
+          "id": "tokens",
+          "element": "input",
+          "type": "number",
+          "value": "17",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "capacity",
+          "element": "input",
+          "type": "number",
+          "value": "6",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "citrus-crates/citrus-crates.js": "209cca308615869ef286ec5d6bd8671b0732cffc69df1ba1d3ffd6c52343b4a4",
+        "citrus-crates/citrus-crates.css": "fc933d5ded071b513b7768159bb52634038f0f6fa52a55464ef8b97ffc27020e",
+        "citrus-crates/types/component.d.ts": "8e1dcc9c35b4653d75669df3c086ba55dee6496171560b6ea36e1516789487e0"
+      }
+    },
+    {
+      "slug": "tea-tray",
+      "baseName": "one-piece-tea-tray",
+      "description": "Arrange up to six fictional tea cups on an illustrated tray and clear individual positions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "cup",
+          "element": "select",
+          "options": [
+            {
+              "value": "blue"
+            },
+            {
+              "value": "red"
+            },
+            {
+              "value": "gold"
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-tray/tea-tray.js": "9e805f87cefe5958c3746cbde5be45ff9d30d8aac6aaa73b39544f63eae41e42",
+        "tea-tray/tea-tray.css": "6ac9548a02b62a62802b5e67ef6fa4f74692cb9a4814cd00a3a95dec5440530b",
+        "tea-tray/types/component.d.ts": "34163169a0ec134fd4bb6af73f146690a54dcf6113058e99ea3b40d41314672d"
+      }
+    },
+    {
+      "slug": "recipe-card-tokens",
+      "baseName": "one-piece-recipe-card-tokens",
+      "description": "Scale an imaginary recipe-card set of decorative paper recipe tokens, not real quantities or dietary guidance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tokens",
+          "element": "div"
+        },
+        {
+          "id": "sets",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "20"
+        },
+        {
+          "id": "citrus",
+          "element": "input",
+          "type": "number",
+          "value": "3",
+          "min": "0",
+          "max": "12"
+        },
+        {
+          "id": "tea",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "0",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "recipe-card-tokens/recipe-card-tokens.js": "e6b7d1a32fc0c251dc50e5862554a018ede2699c789631f7e0d4afa6dfd4b7da",
+        "recipe-card-tokens/recipe-card-tokens.css": "6096365434169800c16f2d29cf148a5b937497323f8e80bc67d6ac8bb4da3379",
+        "recipe-card-tokens/types/component.d.ts": "c646f3e153c2643336c1448160c6eef6f1b127d66ebc71c36fa66acc906848c2"
+      }
+    },
+    {
+      "slug": "galley-tickets",
+      "baseName": "one-piece-galley-tickets",
+      "description": "Manage sample galley order tickets, with priority insertion, first ticket completion and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tickets",
+          "element": "div"
+        },
+        {
+          "id": "dish",
+          "element": "select",
+          "options": [
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Fruit"
+            },
+            {
+              "value": "Toast"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "serve",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "galley-tickets/galley-tickets.js": "ecfbf8d44247e0df05f4f83facf6af8b69e74bf67a333462428202e7b28cdcc0",
+        "galley-tickets/galley-tickets.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "galley-tickets/types/component.d.ts": "c2c914dfddd24c9c18894f642e89295b4bb4ab07245be4c148742e6443a3e152"
+      }
+    },
+    {
+      "slug": "pantry-shelf",
+      "baseName": "one-piece-pantry-shelf",
+      "description": "Organize fictional pantry labels by shelf and quantities, preventing duplicate item names. Stock labels only.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pantry",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Tea",
+          "maxlength": "32"
+        },
+        {
+          "id": "shelf",
+          "element": "select",
+          "options": [
+            {
+              "value": "Upper"
+            },
+            {
+              "value": "Middle"
+            },
+            {
+              "value": "Lower"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "50"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pantry-shelf/pantry-shelf.js": "9787331415f3946743be737dc4448181dac82eab3c000e812e16d560eb3a2119",
+        "pantry-shelf/pantry-shelf.css": "ee84f29fc491502d8a72744faecbc73a9b9fe69a259985c0f1d7c6a162690bb5",
+        "pantry-shelf/types/component.d.ts": "43aa4e484a7f49ce6da9ea5bbcfe0535e2ddc0a518be36f77c27b6863e190676"
+      }
+    },
+    {
+      "slug": "crew-roles",
+      "baseName": "one-piece-crew-roles",
+      "description": "Assign imaginary crew members to peaceful creative roles, one role per member, with unique assignment validation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "roles",
+          "element": "div"
+        },
+        {
+          "id": "member",
+          "element": "select",
+          "options": [
+            {
+              "value": "Member A"
+            },
+            {
+              "value": "Member B"
+            },
+            {
+              "value": "Member C"
+            },
+            {
+              "value": "Member D"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional labels; examples are neutral only."
+        },
+        {
+          "id": "role",
+          "element": "select",
+          "options": [
+            {
+              "value": "Postcard editor"
+            },
+            {
+              "value": "Galley card keeper"
+            },
+            {
+              "value": "Songbook keeper"
+            },
+            {
+              "value": "Festival decorator"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "crew-roles/crew-roles.js": "75990c6bb43e137eafda94507a8a387aabd11608ece5135dec683e404be59788",
+        "crew-roles/crew-roles.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "crew-roles/types/component.d.ts": "d6875ed757478fe696e8b5e3fcd2e18be53830a821314eba064dc31b41f02ad4"
+      }
+    },
+    {
+      "slug": "chore-rota",
+      "baseName": "one-piece-chore-rota",
+      "description": "Schedule sample creative chores in three fictional time slots; reject double booking of the same crew member or slot.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rota",
+          "element": "div"
+        },
+        {
+          "id": "slot",
+          "element": "select",
+          "options": [
+            {
+              "value": "Morning"
+            },
+            {
+              "value": "Midday"
+            },
+            {
+              "value": "Afternoon"
+            }
+          ]
+        },
+        {
+          "id": "member",
+          "element": "select",
+          "options": [
+            {
+              "value": "Member A"
+            },
+            {
+              "value": "Member B"
+            },
+            {
+              "value": "Member C"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional labels; examples are neutral only."
+        },
+        {
+          "id": "chore",
+          "element": "select",
+          "options": [
+            {
+              "value": "Postcards"
+            },
+            {
+              "value": "Tea tray"
+            },
+            {
+              "value": "Songbook"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "chore-rota/chore-rota.js": "d67a1cc31a5d395711015a3f1c6311283c58480fe6a02323ea242b8676c8f6e0",
+        "chore-rota/chore-rota.css": "6096365434169800c16f2d29cf148a5b937497323f8e80bc67d6ac8bb4da3379",
+        "chore-rota/types/component.d.ts": "739d5cd433f91053d6e6a0851103bc467de582debe02df574a578a365ce5f285"
+      }
+    },
+    {
+      "slug": "deck-bunting",
+      "baseName": "one-piece-deck-bunting",
+      "description": "Design decorative pennants for a fictional celebration, adjusting count and alternating colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bunting",
+          "element": "svg",
+          "viewbox": "0 0 320 150",
+          "aria-label": "Decorative bunting"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "first",
+          "element": "input",
+          "type": "color",
+          "value": "#b44b3b"
+        },
+        {
+          "id": "second",
+          "element": "input",
+          "type": "color",
+          "value": "#226b98"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "deck-bunting/deck-bunting.js": "06cc8b51c3282e0fec2a5a3b623df67c41a53691846682e0383e5c19cd573662",
+        "deck-bunting/deck-bunting.css": "6096365434169800c16f2d29cf148a5b937497323f8e80bc67d6ac8bb4da3379",
+        "deck-bunting/types/component.d.ts": "d87745edfb50d0d5ac5f3e85cc98bfd7ccca9472ee380a25e035b6651e991885"
+      }
+    },
+    {
+      "slug": "book-lending",
+      "baseName": "one-piece-book-lending",
+      "description": "Lend fictional library titles to imaginary crew members, mark returns, and report available copies.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "book",
+          "element": "select",
+          "options": [
+            {
+              "value": "Island poems"
+            },
+            {
+              "value": "Ocean sketches"
+            },
+            {
+              "value": "Galley stories"
+            }
+          ]
+        },
+        {
+          "id": "person",
+          "element": "select",
+          "options": [
+            {
+              "value": "Reader A"
+            },
+            {
+              "value": "Reader B"
+            },
+            {
+              "value": "Reader C"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional labels; examples are neutral only."
+        },
+        {
+          "id": "lend",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "book-lending/book-lending.js": "a5dc94430d423b215d036a10176fe452070acce28638db481a2afd5a46f3f5e4",
+        "book-lending/book-lending.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "book-lending/types/component.d.ts": "9231480fa2b9055a6d0e35265911bc6e4b2ee0c3a2e558768a7d9cd0aafb2eb8"
+      }
+    },
+    {
+      "slug": "songbook-playlist",
+      "baseName": "one-piece-songbook-playlist",
+      "description": "Arrange an imaginary songbook sequence, move the selected original title to another slot, and export the list. No copyrighted lyrics or audio.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "songs",
+          "element": "div"
+        },
+        {
+          "id": "song",
+          "element": "select",
+          "options": [
+            {
+              "value": "Morning Tide"
+            },
+            {
+              "value": "Paper Moon"
+            },
+            {
+              "value": "Orchard Bells"
+            },
+            {
+              "value": "Harbor Waltz"
+            }
+          ]
+        },
+        {
+          "id": "slot",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "move",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "songbook-playlist/songbook-playlist.js": "3ff6f58d19140347007cf7a50307ceff215d23d97e2d3a69454c4b035b7016ce",
+        "songbook-playlist/songbook-playlist.css": "ee84f29fc491502d8a72744faecbc73a9b9fe69a259985c0f1d7c6a162690bb5",
+        "songbook-playlist/types/component.d.ts": "804a868ab58882e427ab37023756800829b79cbdcf6cf3056f7411a8736a6764"
+      }
+    },
+    {
+      "slug": "scrapbook-packing",
+      "baseName": "one-piece-scrapbook-packing",
+      "description": "Check off imaginary stationery supplies and calculate the number packed in a paper travel scrapbook.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "5"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "pack",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scrapbook-packing/scrapbook-packing.js": "f4690157fe8aad02ea38155637a1ede7c24e193ff32c46324829567a33ba3b24",
+        "scrapbook-packing/scrapbook-packing.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "scrapbook-packing/types/component.d.ts": "83258697eacd7708f64f33c6b19ec4e5db75c826bb0176362cf76f9a91f0dc01"
+      }
+    },
+    {
+      "slug": "sail-swatch",
+      "baseName": "one-piece-sail-swatch",
+      "description": "Preview an original decorative fabric swatch with colors, pattern and border choices. Not functional sail design or navigation advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fabric",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#226b98"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#b44b3b"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Stripe"
+            },
+            {
+              "value": "Check"
+            },
+            {
+              "value": "Dots"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sail-swatch/sail-swatch.js": "6265503d99dc0c8fab4ddc2ca50c46ea6c6a02e0e4eb0e3ec4f9bf11ec50a9e9",
+        "sail-swatch/sail-swatch.css": "c13c342487e83ab3263794ba1361ad2757fd3173598960beb65271636f6ca8d8",
+        "sail-swatch/types/component.d.ts": "6dc5f321192951fce5138dc0c47bfcf777bb838d80d9f7cd924e3428bb383157"
+      }
+    },
+    {
+      "slug": "seashell-mosaic",
+      "baseName": "one-piece-seashell-mosaic",
+      "description": "Create a 4×4 original shell mosaic with optional mirror pairing and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mosaic",
+          "element": "div"
+        },
+        {
+          "id": "tile",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "seashell-mosaic/seashell-mosaic.js": "469356613e2d8a9ebd065d4d0c883fa831bc67aeeefc7cbaad57dffc5deb2745",
+        "seashell-mosaic/seashell-mosaic.css": "15b7cfe49775b3a58d4a0cdfe063273fcec5025ead9c44307b70bae0ac5865e5",
+        "seashell-mosaic/types/component.d.ts": "c2d46ddd7b25e2f41a75df4f6f58e913c90885736e397d1fe64f5c5a7b320a3e"
+      }
+    },
+    {
+      "slug": "nautical-memory",
+      "baseName": "one-piece-nautical-memory",
+      "description": "Match four pairs of original nautical postcard motifs, including a keyboard-friendly restart and attempt count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "restart",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "nautical-memory/nautical-memory.js": "3720edfdcedfc3b5bd6fafe9098b77e13f1a2f1834e747cabea83492a5c763e2",
+        "nautical-memory/nautical-memory.css": "509c248c3d05b1b2c3bf7bbfcd7d2ad1349511b7ea8f3bbaacc85d060eebd93a",
+        "nautical-memory/types/component.d.ts": "66db526c416c54f5e56a0856fde2ff1d5ccd9bfb8775af73b415392e85915a78"
+      }
+    },
+    {
+      "slug": "harbor-festival-poster",
+      "baseName": "one-piece-harbor-festival-poster",
+      "description": "Compose a local festival poster preview with original headline, subtitle, date, and color theme. No event submission.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "sub-out",
+          "element": "p"
+        },
+        {
+          "id": "date-out",
+          "element": "small"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Harbor Lights",
+          "maxlength": "35"
+        },
+        {
+          "id": "sub",
+          "element": "input",
+          "value": "Paper lantern evening",
+          "maxlength": "50"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-25"
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Day"
+            },
+            {
+              "value": "Night"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "harbor-festival-poster/harbor-festival-poster.js": "5baccf4191d4ef4ac8b1437cef8a4e36acafc44354f28f236a6cec903920777b",
+        "harbor-festival-poster/harbor-festival-poster.css": "e964f2d4eb698b4a5c9a58717421d17bf9778dbe477be5ed9286a2b00cf8945c",
+        "harbor-festival-poster/types/component.d.ts": "48d457e383f716e2eb8dd3a8e047bf335e7236586641205eb61e77d0958ead94"
+      }
+    },
+    {
+      "slug": "photo-journal",
+      "baseName": "one-piece-photo-journal",
+      "description": "Record a fictional illustrated album entry with date, caption and category, search saved entries, and export the complete archive.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "journal",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "caption",
+          "element": "textarea",
+          "maxlength": "160",
+          "value": "Market postcards"
+        },
+        {
+          "id": "cat",
+          "element": "select",
+          "options": [
+            {
+              "value": "Harbor"
+            },
+            {
+              "value": "Market"
+            },
+            {
+              "value": "Garden"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "photo-journal/photo-journal.js": "fd516e63d86865c3f6fb5799df2b8dc61b5939059b7b7fbc45113eee2f1959ce",
+        "photo-journal/photo-journal.css": "1a71ba01625894e89a802b0cda7dfb8a48046c7c31c5f53b0f39aa6978b58201",
+        "photo-journal/types/component.d.ts": "f5cb3d854de570eb2ed517a618bddcdad5cbe7779836ea7f4731425af1303b7e"
+      }
+    },
+    {
+      "slug": "souvenir-islands",
+      "baseName": "one-piece-souvenir-islands",
+      "description": "Mark collectible souvenir icons on a decorative fictional island chart; this is not a route planner or real navigation map.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "chart",
+          "element": "svg",
+          "viewbox": "0 0 300 180",
+          "aria-label": "Decorative imaginary island chart"
+        },
+        {
+          "id": "islands",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "souvenir-islands/souvenir-islands.js": "a4a19d6d19590c23cb763fb43f3e0becb74728b03081bb08f15c28a4fd349bfc",
+        "souvenir-islands/souvenir-islands.css": "d89b7d54632652822bff344e9f493b5ec77a82926ae9170b9b9e1aad23393469",
+        "souvenir-islands/types/component.d.ts": "75f84a4e6aeffad47b7c961f4789bf6d4fcf4be6214fe42b9ee9f4a7ddb684b7"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Book Lending, Chore Rota and Crew Roles use neutral example selected labels rather than original franchise-named HTML values. Wax Seal uses neutral monogram CA. Songbook Playlist contains generic text-only title labels, no audio, melody, lyrics or media. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
