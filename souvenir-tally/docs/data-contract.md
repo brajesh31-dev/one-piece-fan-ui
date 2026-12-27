@@ -29,3 +29,7 @@ Three fictional counts start Paper charm 2, Shell card 1, Cloth pennant 0. Selec
 | Example expected text | 4 SOUVENIRS |
 
 No purchase, currency or persistence. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Fixed three quantities. Remove disabled for selected zero count; changing category redraws disabled flag without altering total. Add no explicit upper cap, no undo/reset or actual goods. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
