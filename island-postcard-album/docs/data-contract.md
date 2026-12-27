@@ -37,3 +37,7 @@ Five immutable postcard IDs, order is a permutation, caption array indexed by ID
 | Example expected text | 5/5 UNIQUE · STRIP |
 
 No export or persistence; reload resets album, bookmarks and history. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Draw writes stored caption and position back into controls, so typing without Save is discarded upon selection/layout/bookmark/move/undo redraw. Captions indexed by immutable postcard ID not position. Bookmark map is independent of undo history; same trimmed name overwrites snapshot, restore snapshots current model before applying copy. Selection and bookmark store are not undone. Same-position Move no-op; other accepted edits can snapshot even unchanged. Fixed CSS illustration sprite held source-only. No actual travel or persistence. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
