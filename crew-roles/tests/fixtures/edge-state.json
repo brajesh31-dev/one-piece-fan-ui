@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "component": "crew-roles",
+  "scenario": "Existing source preset selected by keyboard only; duplicate role guard and stale status. Neutral host supplies own values.",
+  "sourceSha256": "75990c6bb43e137eafda94507a8a387aabd11608ece5135dec683e404be59788",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 ASSIGNED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ASSIGNED"
+        },
+        {
+          "kind": "count",
+          "selector": "#roles .row",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#member",
+        "key": "ArrowDown"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ASSIGNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ASSIGNED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Role already assigned"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#role",
+        "value": "Festival decorator"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ASSIGNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ASSIGNED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Role already assigned"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#roles .row:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ASSIGNED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
