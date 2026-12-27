@@ -28,3 +28,7 @@ Fixed name/count tuples; search lowercases and matches substring, then sorts alp
 | Example expected text | 1 ISLANDS |
 
 No navigation, editing or export. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Search lowercases but no trimming; matches invented title only, not collection count. Sort by locale title or descending numeric count; zero matches valid filter, source unchanged. No actual geography/navigation. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
