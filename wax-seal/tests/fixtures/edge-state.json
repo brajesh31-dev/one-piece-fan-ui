@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "wax-seal",
+  "scenario": "Shape Circle/Square selects SVG circle or rounded rect. Monogram raw literal text, no uppercase conversion or nonempty validation. Color updates fill only. No official seal/credential, physical wax procedure or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "CIRCLE SEAL"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#mono",
+        "value": "ab"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#seal text",
+          "expected": "ab"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Square"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#seal rect",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#mono",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#seal text",
+          "expected": ""
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "5886b02b7a76be07eace57135cf0be2c99cf71b78693f2ce4d59a7bffd2f6244"
+}
