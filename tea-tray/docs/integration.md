@@ -29,11 +29,11 @@ Serve the repository via loopback HTTP; open `tea-tray/examples/` and press Run 
 
 ## New strict distribution and native host boundary
 
-Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
+Verified GitHub strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, the new GitHub package version and named prerelease are verified; public npm deferred.
 
 Named slot buttons include current color and focus restored after click; Clear redraw lacks explicit focus restore. Text occupied count independent of color.
 
-Only after verified publication and authenticated access:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/one-piece-tea-tray@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
