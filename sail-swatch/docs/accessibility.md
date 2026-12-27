@@ -21,3 +21,10 @@ In the sample, `#summary` must expose CHECK SWATCH. Verify that focus remains vi
 Native color and select inputs; visual effect not a functional sail or design calculation. No separate border editing in model.
 
 Try the actual sequence: Select Check then first color #ffcc00: summary CHECK SWATCH and style uses rgb(255,204,0). Switch motif and inspect preview. Inspect focus after every redraw using Tab/Shift+Tab. Repeat at 930, 390 and 320 CSS pixels with reduced-motion preference; check the visible labels and summary while ignoring decorative color/image cues. A responsive keyboard interaction test is not complete assistive technology or WCAG certification. Record a focus or label defect using the actual control name, input value, viewport and expected state.
+
+
+## Source-specific keyboard and state check
+
+Read motif text and native selected colors; chosen colors may make patterns hard to distinguish. Native fields persist, review real contrast without claiming certification.
+
+Static inspection does not establish current browser or assistive-technology results.
