@@ -37,7 +37,7 @@ npm install @brajesh31-dev/one-piece-fan-ui@0.1.0 --registry=https://npm.pkg.git
 npm install @brajesh31-dev/one-piece-island-postcard-album@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-Historical v0.1.0 component commands remain in their existing guides. Its installed HTML, CSS and JS remain together; the registry edition used neutral decorative SVG art. These old names/versions are not strict proposed v0.2.0. Browse Pages for original illustrated source.
+Historical v0.1.0 component commands remain in their existing guides. Its installed HTML, CSS and JS remain together; the registry edition used neutral decorative SVG art. These old names/versions are not verified strict GitHub v0.2.0. Browse Pages for original illustrated source.
 
 [Official authentication details](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
 
@@ -71,12 +71,24 @@ Production panels require no npm runtime dependency and install offline from loc
 
 The code-only GitHub Packages version is not a prerequisite to use the illustrated source. If registry publication or visibility is pending, use the local archive route; do not attempt a different registry host or bypass package authentication.
 
-## Proposed strict v0.2.0 consumer
+## Verified strict GitHub v0.2.0 consumer
 
-The strict candidate provides 24 eligible original JS/CSS and vetted existing type-only selector/fixture declarations plus umbrella, not runnable HTML or artwork. Island Postcard Album held entirely due fixed CSS WebP atlas, its historical public v0.1.0 and original source remain intact. Proposed example @brajesh31-dev/one-piece-postcard-rack@0.2.0 and umbrella @brajesh31-dev/one-piece-fan-ui@0.2.0 are not yet asserted publicly available. Once actual verified archive exists, install in clean offline consumer:
+The verified strict GitHub package provides 24 eligible original JS/CSS and vetted existing type-only selector/fixture declarations plus umbrella, not runnable HTML or artwork. Island Postcard Album held entirely due fixed CSS WebP atlas, its historical public v0.1.0 and original source remain intact. Verified example @brajesh31-dev/one-piece-postcard-rack@0.2.0 and umbrella @brajesh31-dev/one-piece-fan-ui@0.2.0 are publicly available through GitHub Packages. Once actual verified archive exists, install in clean offline consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
 Individual source-derived slug.js/css and umbrella slug/slug.js/css plus old type-only declarations; inspect actual manifest export paths. The IIFE expects compatible native document before load; for Postcard Rack supply #scene, #favorites, #rack and #summary and semantic controls/labels based on [source page](../postcard-rack/index.html) and [source runtime](../postcard-rack/postcard-rack.js). Existing types describe selectors/fixture data, not callable module exports. Isolate each document; independently cleared art and neutral synthetic values only. Crew Roles, Chore Rota and Book Lending host names must not be source character defaults. Songbook Playlist is text-only, never audio.
 
-Strict browser evidence requires actual installed JS/CSS HTTP paths and response bytes; independently authorized source HTML/art fixture outside package, no source fallback. Historical HTML/neutral artwork gate not strict proof. Public npm staging deferred, no new registry claim. See [Package editions](PACKAGES.md) and [Release](RELEASE.md).
+Strict browser evidence requires actual installed JS/CSS HTTP paths and response bytes; independently authorized source HTML/art fixture outside package, no source fallback. Historical HTML/neutral artwork gate not strict proof. Public npm staging deferred; new GitHub package versions verified. See [Package editions](PACKAGES.md) and [Release](RELEASE.md).
+
+## Verified GitHub Packages umbrella
+
+With appropriate registry authentication:
+
+    npm install @brajesh31-dev/one-piece-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+See [the verified inventory](STAGING-INVENTORY.md).
+
+## Verified public release-file download
+
+[Umbrella v0.2.0 archive](https://github.com/brajesh31-dev/one-piece-fan-ui/releases/download/v0.2.0/brajesh31-dev-one-piece-fan-ui-0.2.0.tgz) · [Coastal Palette v0.2.0 archive](https://github.com/brajesh31-dev/one-piece-fan-ui/releases/download/coastal-palette-v0.2.0/brajesh31-dev-one-piece-coastal-palette-0.2.0.tgz). Both actual signed-out downloads matched recorded SHA-256 and installed successfully in independent clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; public release archives are a separate route. Use exact versioned release links rather than Latest for preview releases. Public npm staging remains deferred.
