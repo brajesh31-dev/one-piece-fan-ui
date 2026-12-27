@@ -20,3 +20,10 @@ In the sample, `#summary` must expose 1/4 COLLECTED. Verify that focus remains v
 Buttons named Meadow/Orchard/Lantern/Snow; pressed state and count convey selection separately from color. Focus restored after toggle.
 
 Try the actual sequence: Select Meadow: 1/4, first ellipse gold #dca53e. Select more, toggle Meadow off, Clear: 0/4. Inspect focus after every redraw using Tab/Shift+Tab. Repeat at 930, 390 and 320 CSS pixels with reduced-motion preference; check the visible labels and summary while ignoring decorative color/image cues. A responsive keyboard interaction test is not complete assistive technology or WCAG certification. Record a focus or label defect using the actual control name, input value, viewport and expected state.
+
+
+## Source-specific keyboard and state check
+
+Native toggles expose aria-pressed, actual collection count and static descriptive chart. Explicit clicked replacement focus; clear retains button and resets count. No real map.
+
+Static inspection does not establish current browser or assistive-technology results.
