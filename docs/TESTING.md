@@ -27,7 +27,8 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Original browser | 25 standalone panels + gallery at three widths | 78 actual interaction/viewport cases |
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
-| Code-only staging | equivalent package set, neutral SVGs, SHA256/512 | 26 offline installs, approved archive paths |
+| Historical neutral v0.1.0 staging | equivalent package set, neutral SVG and HTML | historic 26 archive shape only |
+| Proposed strict v0.2.0 | 24 eligible + umbrella, distinct 3 forms | 75 variants if built, actual archive/export/original byte proof |
 | Code-only browser & examples | same staged source and fixture behavior | 153 actual cases |
 | Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
 
@@ -59,6 +60,12 @@ Postcard Rack's Save/Unsave buttons may be recreated or disappear after filterin
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The umbrella must contain the gallery and all component package entry points. Standalone artifacts must include their own sibling CSS/JS, art, metadata, fixture, example and tests. The neutral staged variant must include SVG replacement rather than fan WebPs.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. Historical illustrated source and neutral v0.1.0 archives contain source/neutral HTML/art and examples. Strict v0.2.0 has only 24 eligible JS/CSS and existing vetted generic type-only declarations, approved code docs/license/metadata; no HTML, art/neutral replacements/examples/new declarations/media. Island Postcard Album source-only. Verify exact exports, original code/type hash and actual installed JS/CSS response paths and byte provenance in individual/umbrella cases. Authorized source markup/art separate fixture only; source fallback not package proof.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
+
+## Strict installed boundary and benign fixtures
+
+Source suite covers 78 width cases and 75 executable examples. Use [native worked recipes](../README.md#native-worked-recipes) for actual outcomes. Crew Roles, Chore Rota and Book Lending host input names generic, source named fixture values must not become package content. Synthetic capacity and role rejection, exact queue order/Undo, journal filtered vs full records are real local state constraints. Songbook Playlist is original fictional title array; no music, lyrics, audio or playback. No actual file export executed by docs audit. Source size/count and navigation-themed decoration are not operational craft, dietary, physical sail or nautical guidance.
+
+Record exact source SHA, candidate digest and installed path/byte evidence, browser/version and result/limitations. Historical neutral-stage success is not strict v0.2.0 success. Public npm staging deferred. Hosted source and security results and verified external releases are independent.
