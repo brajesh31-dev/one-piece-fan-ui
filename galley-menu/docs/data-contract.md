@@ -28,3 +28,7 @@ Five fixed fictional dish names, Set tracks selected in insertion order. Toggle 
 | Example expected text | 2 MENU CARDS |
 
 galley-menu.json array of selected strings, no nutrition data. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Fixed five cards toggle Set. Clear resets. Export disabled empty; local array current insertion order (unselect/reselect puts last). No real orders/food/dietary recommendations; no new fixture download. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
