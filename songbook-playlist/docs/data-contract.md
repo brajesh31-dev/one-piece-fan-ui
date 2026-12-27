@@ -19,6 +19,12 @@ Initial summary: **4 SONGS**. The source uses ephemeral local page state. Do not
 
 The executable example expects `#summary` to become `4 SONGS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Native selection moves an existing fixed text title by removing it then inserting at zero-based position0–3. Choosing a title or position alone does not change list. Moving same title to same slot leaves count/order unchanged. Existing optional JSON download serializes ordered text titles only; no audio, melody, lyrics, media playback, generation or actual download has been performed. This is local title ordering, not a music model or playlist service.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
+
 ## State transitions and invariants
 
 Array of four fictional titles; move removes selected title then inserts at selected position. Selection alone doesn't mutate sequence.
