@@ -1,0 +1,27 @@
+# Postcard Rack: advanced native integration
+
+## Ownership and accepted state
+
+Favorites Set persists independently of scene filter; favorite-only flag remains when category changes. Unsave while favorite-only can remove focused button. Zero visible rows valid. No export or real travel.
+
+Read visible count and pressed state after actual native filter event, not assumed focus restoration.
+
+[Source contract](../contracts/controls.json) and [native selector declarations](../types/component.d.ts) define actual markup. Current classic script expects unique document IDs; use authorized source in a dedicated document/iframe. No new runtime API. Dispatch actual native events; query generated children after redraw rather than holding stale references.
+
+## Deterministic independent edge sequence
+
+From fresh source:
+
+1. `named Save Blue Harbor` → `#summary` text = `4 POSTCARDS`.
+2. `press #favorites Space` → `#summary` text = `1 POSTCARDS`.
+3. `select #scene Garden` → `#summary` text = `0 POSTCARDS`.
+4. `select #scene All` → `#summary` text = `1 POSTCARDS`.
+5. `named Unsave Blue Harbor` → `#summary` text = `0 POSTCARDS`.
+
+[Edge-state fixture](../tests/fixtures/edge-state.json) records the expected transitions separately from the [existing example](../examples/index.html). Verify native text/count/disabled/value results at 930/390/320 CSS pixels and reduced-motion preference. New source-derived expectations are not actual hosted evidence; fixture does not activate any download or real-world action.
+
+## Distribution and debugging
+
+Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
+
+If output differs, inspect actual field state, active filter and status before changing expected values. Repeat against authorized source, then review host markup/event compatibility. Preserve licensed source artwork boundaries and invented sample data. [Troubleshooting](troubleshooting.md) · [Usage](usage.md) · [Accessibility](accessibility.md).
