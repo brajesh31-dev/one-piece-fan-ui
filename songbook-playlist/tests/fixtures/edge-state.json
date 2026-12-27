@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "songbook-playlist",
+  "scenario": "Local title ordering only, no music/audio/media or download. Move existing default title to last then back.",
+  "sourceSha256": "3ff6f58d19140347007cf7a50307ceff215d23d97e2d3a69454c4b035b7016ce",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 SONGS"
+    },
+    {
+      "kind": "text",
+      "selector": "#songs .card:first-child",
+      "expected": "1. Morning Tide"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#slot",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SONGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#songs .card:last-child",
+          "expected": "4. Morning Tide"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SONGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#slot",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SONGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#move"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#songs .card:first-child",
+          "expected": "1. Morning Tide"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SONGS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
