@@ -21,3 +21,10 @@ In the sample, `#summary` must expose 9 PENNANTS. Verify that focus remains visi
 Native inputs; visible summary count independent of decoration. Browser numeric constraints should be respected; no explicit validation beyond supplied input bounds.
 
 Try the actual sequence: Set count 9; nine polygons. Set first #ffcc00; polygon one fill reflects color. Change second to inspect alternation. Inspect focus after every redraw using Tab/Shift+Tab. Repeat at 930, 390 and 320 CSS pixels with reduced-motion preference; check the visible labels and summary while ignoring decorative color/image cues. A responsive keyboard interaction test is not complete assistive technology or WCAG certification. Record a focus or label defect using the actual control name, input value, viewport and expected state.
+
+
+## Source-specific keyboard and state check
+
+Native color/range inputs persist while static SVG nodes rebuild. Text pennant count independent of alternating colors, verify chosen field values.
+
+Static inspection does not establish current browser or assistive-technology results.
