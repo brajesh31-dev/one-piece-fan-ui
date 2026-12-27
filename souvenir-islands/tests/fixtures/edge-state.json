@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "souvenir-islands",
+  "scenario": "Decorative collection toggle not geography/navigation.",
+  "sourceSha256": "a4a19d6d19590c23cb763fb43f3e0becb74728b03081bb08f15c28a4fd349bfc",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 COLLECTED"
+    },
+    {
+      "kind": "count",
+      "selector": "#islands button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#islands button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 COLLECTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#islands button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#islands button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 COLLECTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#islands button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 COLLECTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#islands button:first-child",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 COLLECTED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
