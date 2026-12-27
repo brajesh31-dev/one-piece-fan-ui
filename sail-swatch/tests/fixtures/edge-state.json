@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "sail-swatch",
+  "scenario": "Decorative CSS motif changes independent of chosen colors, no real material.",
+  "sourceSha256": "6265503d99dc0c8fab4ddc2ca50c46ea6c6a02e0e4eb0e3ec4f9bf11ec50a9e9",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "STRIPE SWATCH"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CHECK SWATCH"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#b44b3b"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CHECK SWATCH"
+        },
+        {
+          "kind": "value",
+          "selector": "#a",
+          "expected": "#b44b3b"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Dots"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DOTS SWATCH"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
