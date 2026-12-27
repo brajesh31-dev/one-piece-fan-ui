@@ -28,3 +28,7 @@ Six slots start blue, empty, empty, red, empty, empty. Applying selected cup col
 | Example expected text | 3/6 CUPS |
 
 No export or actual beverage order. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Six decorative slots initial blue first/red fourth. Click writes chosen cup style or Empty, overwrite occupied does not increment count, duplicate colors allowed. Clear resets all, no actual beverage prep or service. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
