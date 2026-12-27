@@ -29,11 +29,11 @@ Serve the repository via loopback HTTP; open `wax-seal/examples/` and press Run 
 
 ## New strict distribution and native host boundary
 
-Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
+Verified GitHub strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, the new GitHub package version and named prerelease are verified; public npm deferred.
 
 Use actual monogram text and shape count; summary shape only. Native color well gives color selection independently.
 
-Only after verified publication and authenticated access:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/one-piece-wax-seal@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
