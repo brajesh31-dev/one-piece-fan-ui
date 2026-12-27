@@ -17,6 +17,12 @@ Initial summary: **0/4 COLLECTED**. The source uses ephemeral local page state. 
 
 The executable example expects `#summary` to become `1/4 COLLECTED`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Four fixed decorative imaginary place indices toggled in Set; collection count distinct selected, not sequence or distance. Clear empties Set. SVG redraw highlights selected ellipses and static text labels; native buttons rebuilt and clicked replacement focused. No real geography, navigation, map service, itinerary, traveling or souvenir purchase.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
+
 ## State transitions and invariants
 
 Four fixed fictional coordinate triples and a selected Set of indices. SVG ellipse color switches between cream/gold; buttons use aria-pressed. Clear empties set.
