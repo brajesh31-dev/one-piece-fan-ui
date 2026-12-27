@@ -6,7 +6,7 @@ Initial summary: **0 ASSIGNED**. The source uses ephemeral local page state. Do 
 
 ## Input targets
 
-- `#member` (select, Member); options: Luffy, Nami, Sanji, Usopp
+- `#member` (select, Member); options: existing source presets (consumer supplies neutral fictional labels)
 - `#role` (select, Role); options: Postcard editor, Galley card keeper, Songbook keeper, Festival decorator
 - `#assign` (button, Assign role)
 
@@ -17,6 +17,12 @@ Initial summary: **0 ASSIGNED**. The source uses ephemeral local page state. Do 
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `2 ASSIGNED`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## Source-specific edge behavior
+
+Member and role read exact host-native select values. A previously assigned member can change role unless another member already has that role. Same assignment is idempotent, duplicate-other role rejected. Success/removal redraw does not explicitly clear earlier rejection status; inspect current count and rows. No real employment or access management. The named source preset options exist in HTML only, not generic JS; code-only consumer supplies unique neutral fictional values within authorized host markup.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
 
 ## State transitions and invariants
 
