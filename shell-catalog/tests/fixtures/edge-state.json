@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "shell-catalog",
+  "scenario": "Trim nonempty name, case-insensitive uniqueness regardless color. Reject invalid/duplicate without mutation. Remove exact row; accepted Add leaves input and previous error status. Explicit Export enabled only nonempty writes local array name/color; no actual classification/export performed.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SHELLS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": " spiral "
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SHELLS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Enter a distinct shell name"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove Spiral"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "6222f11c53b3eecc08c980d7157a9e6c60dec29df644174652fa21822ed2bc8a"
+}
