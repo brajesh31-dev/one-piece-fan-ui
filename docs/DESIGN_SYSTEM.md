@@ -2,7 +2,7 @@
 
 The illustrated gallery uses peaceful illustrated nautical stationery with ocean blue, cream, coral and gold accents. Preserve legible text and distinguish action state from visual decoration. Each component's design token file is a snapshot of its actual CSS custom properties; if a CSS update changes a token, update its contract too.
 
-The code-only distribution's neutral SVG artwork is an explicit fallback, never represented as the fan illustration. It leaves layout and interactions intact. To customize the packaged software, supply art you have permission to redistribute.
+Historical v0.1.0 neutral edition SVG artwork was a fallback not represented as fan illustration; the new strict v0.2.0 omits all artwork/HTML, with Island Postcard Album held source-only. Consumers supply compatible native markup and independently cleared art and review actual state/layout.
 
 ## Applying actual CSS tokens
 
