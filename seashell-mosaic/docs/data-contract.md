@@ -18,6 +18,12 @@ Initial summary: **0/16 TILES**. The source uses ephemeral local page state. Do 
 
 The executable example expects `#summary` to become `2/16 TILES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Native palette indices0–3 assigned on tile click. Mirror enabled writes horizontally reflected column in same four-column row; changing flag/selector alone does not retroactively change existing pattern. Each click pushes snapshot even no-op; Undo restores board only, selected palette/mirror unchanged. Counts nonzero, including cream, not number of clicks. Rebuilt clicked tile explicitly receives focus. Purely local ornament, no material or craft advice.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
+
 ## State transitions and invariants
 
 16-entry numeric array, zero empty. Each tile activation snapshots previous array; optional mirror maps horizontal counterpart within same four-wide row. Undo restores popped snapshot.
