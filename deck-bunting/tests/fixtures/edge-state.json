@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "deck-bunting",
+  "scenario": "Decorative polygon count and equal color options.",
+  "sourceSha256": "06cc8b51c3282e0fec2a5a3b623df67c41a53691846682e0383e5c19cd573662",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PENNANTS"
+    },
+    {
+      "kind": "count",
+      "selector": "#bunting polygon",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 PENNANTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#bunting polygon",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#second",
+        "value": "#b44b3b"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#bunting polygon:nth-of-type(2)",
+          "name": "fill",
+          "expected": "#b44b3b"
+        },
+        {
+          "kind": "count",
+          "selector": "#bunting path",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PENNANTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#bunting polygon",
+          "expected": 12
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
