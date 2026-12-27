@@ -13,13 +13,13 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-one-pi
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md):
+The preserved historical v0.1.0 GitHub Packages coordinate, subject to actual availability and [authentication](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md):
 
 ```sh
 npm install @brajesh31-dev/one-piece-postcard-rack@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+Historical v0.1.0 neutral-decoration archives are distinct from source. Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
 
 ## Component model and actual behavior
 
@@ -36,3 +36,13 @@ The standalone page retains state only in the current document. The independentl
 Named Save/Unsave buttons indicate state via aria-pressed. If filtering removes focused button, Tab to another meaningful control. Zero postcards is intentional, not an error or loss.
 
 No export; favorites are session-local. See [data contract](docs/data-contract.md) for logical state and [integration](docs/integration.md) to embed. Always re-run the real browser scenario after modifying source markup, selectors, default options or styling.
+
+## New strict v0.2.0 coordinate
+
+Only after actual publication, registry visibility and authorized authentication are verified:
+
+```sh
+npm install @brajesh31-dev/one-piece-postcard-rack@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Advanced native integration](docs/advanced-integration.md) and [independent edge-state fixture](tests/fixtures/edge-state.json) add source-specific observations without changing the original examples/tests.
