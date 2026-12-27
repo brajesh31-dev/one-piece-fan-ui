@@ -18,7 +18,7 @@ No benchmark score is claimed. On a local server, inspect devtools network reque
 - Ensure filters do not trigger unintended network calls or external images.
 - Check any new CSS animations with reduced-motion enabled; avoid gratuitous effects.
 
-The 26 source WebP illustrations are intentional project assets, while historical v0.1.0 staging substituted neutral SVGs. Proposed strict v0.2.0 omits all art/HTML, and holds coupled Island Postcard Album. Distribution boundaries are not reasons to delete tested source imagery. Verify installed consumer performance separately.
+The 26 source WebP illustrations are intentional project assets, while historical v0.1.0 staging substituted neutral SVGs. Verified strict GitHub v0.2.0 omits all art/HTML, and holds coupled Island Postcard Album. Distribution boundaries are not reasons to delete tested source imagery. Verify installed consumer performance separately.
 
 ## Maintenance implications
 
