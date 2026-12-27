@@ -8,6 +8,10 @@ on:
     paths:
       - 'tools/test-runtime/package*.json'
       - 'tools/verify-security.cjs'
+      - 'tools/source-audit.json'
+      - 'tools/build-one-piece-code-packages.mjs'
+      - 'tools/verify-one-piece-code-packages.mjs'
+      - 'tools/verify-installed-contracts.cjs'
       - '.github/workflows/security.yml'
 permissions:
   contents: read
