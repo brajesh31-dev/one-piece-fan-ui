@@ -1,0 +1,28 @@
+
+name: Local archive or installed code problem
+description: Report an exact artifact/runtime issue, distinct from gallery source.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, package name, version, source SHA and digest
+      description: Historical neutral v0.1.0 or proposed strict v0.2.0; local or actual verified registry.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Individual or umbrella installed paths and native reproduction
+      description: Actual JS/CSS response paths and bytes, neutral synthetic compatible host, expected/observed state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Reporting boundaries
+      options:
+        - label: No protected art, real personnel data, named source fixtures, credentials or actual export/audio.
+          required: true
+        - label: Offline archive preparation distinguished from actual verified publication.
+          required: true
