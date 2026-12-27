@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "component": "galley-tickets",
+  "scenario": "Add monotonic fictional ticket IDs, normal append, front prepend (later front ahead of earlier). Complete shifts queue front into completion history; Undo prepends latest completed only, never undoes Add. IDs not reused, duplicates allowed. No real order or service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 WAITING"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tickets .card:first-child",
+          "expected": "1 · Tea"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#first",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#dish",
+        "value": "Fruit"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 WAITING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tickets .card:first-child",
+          "expected": "2 · Fruit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tickets .card:first-child",
+          "expected": "3 · Fruit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#serve"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tickets .card:first-child",
+          "expected": "2 · Fruit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tickets .card:first-child",
+          "expected": "3 · Fruit"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "ecfbf8d44247e0df05f4f83facf6af8b69e74bf67a333462428202e7b28cdcc0"
+}
