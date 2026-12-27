@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "scrapbook-packing",
+  "scenario": "Bulk operation idempotent and individual checkbox update.",
+  "sourceSha256": "f4690157fe8aad02ea38155637a1ede7c24e193ff32c46324829567a33ba3b24",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/5 PACKED"
+    },
+    {
+      "kind": "count",
+      "selector": "#list input",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pack"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5/5 PACKED"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pack"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5/5 PACKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#list label:first-child input"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4/5 PACKED"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/5 PACKED"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
