@@ -13,7 +13,7 @@ npm pack ./island-index --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-one-piece-island-index-0.1.0.tgz
 ```
 
-For the code-only GitHub Packages edition, see [installation](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md). Once published, authenticate and run:
+For the historical v0.1.0 GitHub Packages edition, see [installation](https://github.com/brajesh31-dev/one-piece-fan-ui/blob/main/docs/INSTALLATION.md). Subject to actual availability and authenticated access:
 
 ```sh
 npm install @brajesh31-dev/one-piece-island-index@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
@@ -25,4 +25,18 @@ The HTML, CSS and JS are sibling files. Keep their relative paths and asset dire
 
 Fixed name/count tuples; search lowercases and matches substring, then sorts alphabetically or descending count. No trimming is implemented.
 
-Serve the repository via loopback HTTP; open `island-index/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `1 ISLANDS`. A programmatic assignment alone is not an event. Repeat after Reload panel. Installed archives preserve the sibling file layout under `node_modules/@brajesh31-dev/one-piece-island-index`. Keep illustrations in the same asset paths; use neutral code-only edition for software distribution. No navigation, editing or export.
+Serve the repository via loopback HTTP; open `island-index/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `1 ISLANDS`. A programmatic assignment alone is not an event. Repeat after Reload panel. Historical illustrated local archives preserve the sibling file layout under `node_modules/@brajesh31-dev/one-piece-island-index`. Keep illustrations in the same asset paths in authorized source; historical neutral edition remains distinct. No navigation, editing or export.
+
+## New strict distribution and native host boundary
+
+Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
+
+Read first card and total to distinguish reorder and filtering; trigger search input and sort change.
+
+Only after verified publication and authenticated access:
+
+```sh
+npm install @brajesh31-dev/one-piece-island-index@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Advanced integration and edge-state checks](advanced-integration.md) document additional native transitions. The new strict archive omits HTML and example iframe.
