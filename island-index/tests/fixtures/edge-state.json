@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "island-index",
+  "scenario": "Search lowercases but no trimming; matches invented title only, not collection count. Sort by locale title or descending numeric count; zero matches valid filter, source unchanged. No actual geography/navigation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 ISLANDS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "count"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#index .card:first-child",
+          "expected": "Orange Orchard · 5 cards"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": "harbor"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ISLANDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ISLANDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 ISLANDS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "7649f46d78bf6b457212f0fc2d2774b175ef6419bb732d3bc79933e83fb47e63"
+}
