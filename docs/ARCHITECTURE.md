@@ -4,7 +4,7 @@ The root gallery builds cards from its chapter catalog, filters by category/sear
 
 The independent component manifest points to DOM contracts, design tokens, example and browser test. The root catalog indexes them. Per-component fixture/contract checks catch mismatched IDs, package names, paths and expected state. The browser runner loads each scenario and checks actual control transitions. Examples load a local fixture, interact with native controls and compare output text; they are not replacements for the deeper scenario tests.
 
-Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Release staging is separate and substitutes neutral decoration before packing code-only archives.
+Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 staging substituted neutral decoration and HTML. Proposed strict v0.2.0 excludes all artwork/HTML, holds Island Postcard Album and preserves exact original eligible JS/CSS and vetted type-only declarations.
 
 See [testing](TESTING.md) and [package editions](PACKAGES.md).
 
@@ -29,7 +29,7 @@ For validation, some controls reject a proposed edit (duplicate shell name, crew
 
 Each component manifest maps entry, style, script, art, typed selector definitions, controls, test, example and scenario. Those are local developer interfaces, not service APIs. Component build and stage tooling consume the same inventory. Static contract tests cross-check declared files, IDs, token definitions and fixture expectations. Real browser tests then exercise actual event handlers and computed state; both layers are necessary.
 
-The Pages build copies a deliberate runtime-and-example subset. Tooling, test fixtures, package manifests and policy documents stay in the repository unless required by the executable example. A code-only registry stage is separate and changes art references to neutral SVG; the illustrated source is never silently mutated. See [decision records](ARCHITECTURE_DECISIONS.md), [performance](PERFORMANCE.md) and [package editions](PACKAGES.md).
+The Pages build copies a deliberate runtime-and-example subset. Tooling, test fixtures, package manifests and policy documents stay in the repository unless required by the executable example. Historical neutral stage changed art references. Proposed strict v0.2.0 does not rewrite art dependencies, holds Island Postcard Album and leaves source intact. See [decision records](ARCHITECTURE_DECISIONS.md), [performance](PERFORMANCE.md) and [package editions](PACKAGES.md).
 
 ## Worked lifecycle: album identity and history
 
@@ -47,6 +47,10 @@ The gallery creates one same-origin iframe, while standalone components use rela
 
 ## Dependencies and artifacts
 
-The umbrella package contains the original gallery and 25 component folders. Each standalone package includes its own source and developer aid allowlist. The locked Playwright toolchain is only used for development and CI, not by the runtime page. The package verifier unpacks and installs each archive in a separate temporary npm cache/install directory to catch omitted paths.
+The historical illustrated/neutral umbrella contains original gallery and 25 component folders. Strict candidate umbrella has 24 eligible components and no complete gallery/HTML or artwork. Individual candidates omit those too. The locked Playwright toolchain is only used for development and CI, not by the runtime page. The package verifier unpacks and installs each archive in a separate temporary npm cache/install directory to catch omitted paths.
 
-The code-only staging process starts from a separate output directory, copies allowlisted source files, transforms artwork references, substitutes original neutral SVG graphics, adds registry-only metadata and checks content before pack. It never mutates the illustrated source manifests. Runtime tests use the staged root to catch bad rewritten paths; package publish checks integrity again. Those are independent layers of evidence, not one generic success flag.
+Historical v0.1.0 neutral staging copied files and substituted art. Proposed strict v0.2.0 instead uses exact eligible JS/CSS and old audited generic type-only selector/fixture declarations plus approved docs/license/metadata. No HTML/art/examples/new declarations; hold Island Postcard Album instead of rewriting dependencies. Separate original source browser, strict local install, installed runtime response bytes and registry proof are independent.
+
+## Consumer isolation
+
+Each generic script is a DOM IIFE with document-global selectors, not exported constructor/custom event API. Existing audited declaration files are type-only selector/fixture shapes. Consumer supplies compatible labelled host document before deferred script load and cleared visuals. Source named member markup for Crew Roles, Chore Rota and Book Lending stays source-only; use neutral synthetic host values. Verify actual installed script/style HTTP response bytes and paths, using source markup/art solely as separately authorized outside-archive fixtures, no source fallback. Songbook Playlist is text-only, no music/audio/playback. See [Package inventory](PACKAGES.md), [Installation](INSTALLATION.md).
