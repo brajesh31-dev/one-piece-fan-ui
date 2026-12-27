@@ -18,6 +18,12 @@ Initial summary: **6 PENNANTS**. The source uses ephemeral local page state. Do 
 
 The executable example expects `#summary` to become `9 PENNANTS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Renderer draws one fixed decorative curved path plus n triangles; count refers to polygons only, not background path. Alternating even/odd fills read first/second native colors separately; equal selected colors are allowed. Position and sinusoidal sag are toy schematic coordinates, no actual deck, sailing, rigging, physical dimensions, material handling or construction guidance. No export.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
+
 ## State transitions and invariants
 
 SVG string path and N polygons recalculated from count, alternating two native color values. Positions vary by sine curve; visual only.
