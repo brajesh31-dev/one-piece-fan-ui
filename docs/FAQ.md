@@ -22,7 +22,7 @@ Souvenir Tally disables Remove at zero for selected item; Coastal Palette disabl
 
 ## Can I install the artwork from a public npm registry?
 
-The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. Historical v0.1.0 used neutral SVG/HTML. Proposed strict v0.2.0 has no artwork or HTML, only audited eligible original JS/CSS, existing vetted declarations and approved docs/license/metadata. Island Postcard Album source-only. Public npm staging deferred; actual new publication requires independent verification. See [package editions](PACKAGES.md).
+The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. Historical v0.1.0 used neutral SVG/HTML. Verified strict GitHub v0.2.0 has no artwork or HTML, only audited eligible original JS/CSS, existing vetted declarations and approved docs/license/metadata. Island Postcard Album source-only. Public npm staging deferred; actual new publication requires independent verification. See [package editions](PACKAGES.md).
 
 ## Do tests prove every interaction is accessible and secure?
 
