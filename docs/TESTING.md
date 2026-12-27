@@ -28,7 +28,7 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
 | Historical neutral v0.1.0 staging | equivalent package set, neutral SVG and HTML | historic 26 archive shape only |
-| Proposed strict v0.2.0 | 24 eligible + umbrella, distinct 3 forms | 75 variants if built, actual archive/export/original byte proof |
+| Verified strict GitHub v0.2.0 | 24 eligible + umbrella, distinct 3 forms | 75 verified offline variants, actual archive/export/original byte proof |
 | Code-only browser & examples | same staged source and fixture behavior | 153 actual cases |
 | Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
 
@@ -69,3 +69,7 @@ Before dispatching any publication, ensure the checked archive is the actual one
 Source suite covers 78 width cases and 75 executable examples. Use [native worked recipes](../README.md#native-worked-recipes) for actual outcomes. Crew Roles, Chore Rota and Book Lending host input names generic, source named fixture values must not become package content. Synthetic capacity and role rejection, exact queue order/Undo, journal filtered vs full records are real local state constraints. Songbook Playlist is original fictional title array; no music, lyrics, audio or playback. No actual file export executed by docs audit. Source size/count and navigation-themed decoration are not operational craft, dietary, physical sail or nautical guidance.
 
 Record exact source SHA, candidate digest and installed path/byte evidence, browser/version and result/limitations. Historical neutral-stage success is not strict v0.2.0 success. Public npm staging deferred. Hosted source and security results and verified external releases are independent.
+
+## Observed strict-edition CI evidence
+
+[Source gate](https://github.com/brajesh31-dev/one-piece-fan-ui/actions/runs/52115970954): all 25 existing type declarations and 75 new native edge browser cases (348 actions, 525 assertions). [Installed package gate](https://github.com/brajesh31-dev/one-piece-fan-ui/actions/runs/52115970991): 144 browser cases and 288 exact actual HTTP JS/CSS response-byte comparisons. [Pages](https://github.com/brajesh31-dev/one-piece-fan-ui/actions/runs/52115971067), [CodeQL](https://github.com/brajesh31-dev/one-piece-fan-ui/actions/runs/52115970765) (both languages) and [security dependency audit](https://github.com/brajesh31-dev/one-piece-fan-ui/actions/runs/52115788860) passed. The only subsequent prepublication source change was to the native test harness to select underlying dropdown values explicitly, not any runtime/dependency.
