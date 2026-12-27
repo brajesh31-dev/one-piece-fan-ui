@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "component": "island-postcard-album",
+  "scenario": "Draw writes stored caption and position back into controls, so typing without Save is discarded upon selection/layout/bookmark/move/undo redraw. Captions indexed by immutable postcard ID not position. Bookmark map is independent of undo history; same trimmed name overwrites snapshot, restore snapshots current model before applying copy. Selection and bookmark store are not undone. Same-position Move no-op; other accepted edits can snapshot even unchanged. Fixed CSS illustration sprite held source-only. No actual travel or persistence.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5/5 UNIQUE · GRID"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#caption",
+        "value": "Unsaved sample"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#caption",
+          "expected": "Unsaved sample"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Select Orange Orchard"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#caption",
+          "expected": "Orange Orchard"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#caption",
+        "value": "Sample saved caption"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#caption",
+          "expected": "Sample saved caption"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save-caption"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#bookmark"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#restore",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#caption",
+          "expected": "Orange Orchard"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "5d2435517f778aa7a26d44665fadf2b72304671ed2c104642995cc167f6ccac3"
+}
