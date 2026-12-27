@@ -19,7 +19,7 @@ The preserved historical v0.1.0 GitHub Packages coordinate, subject to actual av
 npm install @brajesh31-dev/one-piece-recipe-card-tokens@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-Historical v0.1.0 neutral-decoration archives are distinct from source. Proposed strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, new actual publication unverified and public npm deferred.
+Historical v0.1.0 neutral-decoration archives are distinct from source. Verified GitHub strict v0.2.0 contains exact original JS/CSS and audited existing type-only declaration plus metadata/software license, no HTML, source or neutral artwork, examples, fixtures or media. Historical v0.1.0 remains preserved. Compatible authorized markup required, the new GitHub package version and named prerelease are verified; public npm deferred.
 
 ## Component model and actual behavior
 
@@ -39,10 +39,14 @@ No export, recipe or dietary guidance. See [data contract](docs/data-contract.md
 
 ## New strict v0.2.0 coordinate
 
-Only after actual publication, registry visibility and authorized authentication are verified:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/one-piece-recipe-card-tokens@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
 [Advanced native integration](docs/advanced-integration.md) and [independent edge-state fixture](tests/fixtures/edge-state.json) add source-specific observations without changing the original examples/tests.
+
+## Verified strict preview release download
+
+[Versioned v0.2.0 original-code archive](https://github.com/brajesh31-dev/one-piece-fan-ui/releases/download/recipe-card-tokens-v0.2.0/brajesh31-dev-one-piece-recipe-card-tokens-0.2.0.tgz). Verify SHA-256 using the [distribution inventory](../docs/STAGING-GITHUB.md); then install the downloaded archive with scripts disabled. GitHub Packages registry authentication is separate from the public release-file route. Historical v0.1.0 is unchanged and public npm remains deferred.
