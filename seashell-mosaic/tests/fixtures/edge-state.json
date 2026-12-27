@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "component": "seashell-mosaic",
+  "scenario": "Future-only reflection and no-op/erase history; selection retained on Undo.",
+  "sourceSha256": "469356613e2d8a9ebd065d4d0c883fa831bc67aeeefc7cbaad57dffc5deb2745",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/16 TILES"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mosaic button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/16 TILES"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#mosaic button:nth-child(4)",
+          "name": "data-tile",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mirror"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/16 TILES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#tile",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/16 TILES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mosaic button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/16 TILES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/16 TILES"
+        },
+        {
+          "kind": "value",
+          "selector": "#tile",
+          "expected": "0"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
