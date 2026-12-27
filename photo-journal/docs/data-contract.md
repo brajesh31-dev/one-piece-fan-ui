@@ -21,6 +21,12 @@ Initial summary: **0/0 ENTRIES**. The source uses ephemeral local page state. Do
 
 The executable example expects `#summary` to become `0/1 ENTRIES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Add requires date and trimmed caption, appends {date,caption,cat}, clears only caption on success. Duplicate entries allowed; search matches caption lowercase substring, no trim/category/date matching. Removal by object identity. Visible/total count; export all entries in insertion order, including filtered-out items, disabled only when dataset empty. Failed status can remain after success/removal. No actual photo input or personal journal, no export executed.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
+
 ## State transitions and invariants
 
 Array of date/caption/category. Add requires nonempty date and trimmed caption; successful Add clears input. Search lowercased substring only changes visible rows. Remove selected entry.
