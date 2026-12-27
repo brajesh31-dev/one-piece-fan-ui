@@ -10,9 +10,8 @@ At [Coastal Palette](../coastal-palette/index.html), retain textual hex list and
 
 ## Verify visual and keyboard meaning
 
-Test controls at 930, 390 and 320 CSS pixels. Preserve focus rings, names, pressed state and summary. At [Seashell Mosaic](../seashell-mosaic/index.html), each tile has symbol and aria-label; color and position should remain distinguishable. [Souvenir Islands](../souvenir-islands/index.html) is a decorative chart; collectible buttons and count convey state independently of fill. Use reduced motion, zoom and keyboard. Validate computed styles where relevant. Neutral code-only artwork must stay functional. Verify original and staged editions separately.
+Test controls at 930, 390 and 320 CSS pixels. Preserve focus rings, names, pressed state and summary. At [Seashell Mosaic](../seashell-mosaic/index.html), each tile has symbol and aria-label; color and position should remain distinguishable. [Souvenir Islands](../souvenir-islands/index.html) is a decorative chart; collectible buttons and count convey state independently of fill. Use reduced motion, zoom and keyboard. Validate computed styles where relevant. Historical neutral edition artwork remains in previous v0.1.0. Strict v0.2.0 contains no art/HTML; host-supplied semantic markup and cleared art must be reviewed separately. Verify original source and actual installed native consumer separately.
 
 ## Change checklist
 
 Document old/new token values and panel scope, verify fixture behavior, update token metadata if actual properties change. Run contract, browser, example and archive gates; report actual limits rather than unqualified accessibility or performance claims.
-
