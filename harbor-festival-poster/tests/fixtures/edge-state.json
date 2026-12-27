@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "harbor-festival-poster",
+  "scenario": "Readiness only title/date presence, not actual event or sending.",
+  "sourceSha256": "5baccf4191d4ef4ac8b1437cef8a4e36acafc44354f28f236a6cec903920777b",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "POSTER READY"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sub",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "POSTER READY"
+        },
+        {
+          "kind": "text",
+          "selector": "#sub-out",
+          "expected": ""
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper poster"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "POSTER READY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INCOMPLETE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
