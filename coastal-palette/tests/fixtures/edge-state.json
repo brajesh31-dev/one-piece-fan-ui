@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "coastal-palette",
+  "scenario": "Four fixed initial swatches. Slot select zero-based, visible 1–4. Selecting slot never synchronizes independent color input. Set writes draft color, Swap exchanges selected and next while selection/color input stays unchanged, disabled last slot. No undo/export/material or contrast certification.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#hex",
+      "expected": "#226b98 · #b44b3b · #dca53e · #fff8e4"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#slot",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#swap",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#color",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#226b98 · #b44b3b · #dca53e · #fff8e4"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#set"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#226b98 · #b44b3b · #dca53e · #123456"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#slot",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#color",
+          "expected": "#123456"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#226b98 · #b44b3b · #123456 · #dca53e"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "dd9761dd883b8168d8d99fb6d17be583927436264b78c61538e2285cde444c15"
+}
