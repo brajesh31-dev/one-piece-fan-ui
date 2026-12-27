@@ -27,7 +27,7 @@ For other controls, open their own accessibility review guide from the catalog. 
 
 At each test width verify document horizontal scroll does not exceed viewport. Check form controls, labels and status wrap naturally. The component preview iframes resize to the embedded content; check the standalone panel as well. At reduced motion, gallery scroll selection avoids smooth scrolling. The test configurations use reduced motion at 320 CSS pixels.
 
-Art may be decorative when independent model labels supply the same information. Do not place essential instruction solely in image pixels or create duplicate spoken labels without reviewing impact. Neutral SVG fallback in code-only packages should preserve controls and meaning independent of fan artwork.
+Art may be decorative when independent model labels supply the same information. Do not place essential instruction solely in image pixels or create duplicate spoken labels without reviewing impact. Historical v0.1.0 neutral SVG fallback preserved the older edition. Strict v0.2.0 contains no artwork or HTML; Island Postcard Album held. Host-provided labels, markup, contrast and isolation require independent accessibility review.
 
 ## Report and regression
 
