@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "component": "book-lending",
+  "scenario": "Duplicate title rejected, same default borrower may hold another title; no name assertions.",
+  "sourceSha256": "a5dc94430d423b215d036a10176fe452070acce28638db481a2afd5a46f3f5e4",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 AVAILABLE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 AVAILABLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 AVAILABLE"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Title already borrowed"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#book",
+        "value": "Ocean sketches"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 AVAILABLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 AVAILABLE"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Title already borrowed"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#books .row:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 AVAILABLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#books .row:nth-child(2) button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 AVAILABLE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
