@@ -2,13 +2,13 @@
 
 ![Original unofficial One Piece-inspired nautical scrapbook](art/diary-cover.webp)
 
-**25 independently functional controls · 26 original fan-inspired illustrations · 78 responsive browser cases · 26 local archive installation checks**
+**25 existing independently functional controls · 26 existing fan-inspired illustrations · 78 source responsive cases defined · 24 proposed strict code-only candidates plus umbrella**
 
 [Explore the live gallery](https://brajesh31-dev.github.io/one-piece-fan-ui/) · [Releases](https://github.com/brajesh31-dev/one-piece-fan-ui/releases) · [Packages](https://github.com/brajesh31-dev/one-piece-fan-ui/packages) · [Report an issue](https://github.com/brajesh31-dev/one-piece-fan-ui/issues/new/choose)
 
 An ocean-blue, cream, coral and gold nautical scrapbook inspired by One Piece, featured in [Anime Corner's Summer 2026 rankings](https://animecorner.me/summer-2026-anime-of-the-season-rankings/). The illustrations are original fan-inspired compositions, not official frames, logos or scripts. The independent, dependency-free panels focus on peaceful fictional postcards, galley cards, crew stationery and decorative craft; no real transactions, sailing or external action.
 
-> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source and live gallery retain original fan-inspired artwork. The optional registry edition is code-only, with neutral decorative placeholders.
+> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source and live gallery retain original fan-inspired artwork. The historical v0.1.0 edition included HTML and neutral geometric SVG decoration. Proposed strict v0.2.0 excludes all artwork and HTML and holds Island Postcard Album entirely source-only.
 
 ## Table of contents
 
@@ -16,6 +16,8 @@ An ocean-blue, cream, coral and gold nautical scrapbook inspired by One Piece, f
 - [Quick start](#quick-start)
 - [Installation and packages](#installation-and-packages)
 - [Component catalog](#component-catalog)
+- [Native worked recipes](#native-worked-recipes)
+- [Strict package inventory](docs/PACKAGES.md)
 - [Embedding and examples](#embedding-and-examples)
 - [Architecture](#architecture)
 - [Accessibility and privacy](#accessibility-and-privacy)
@@ -51,52 +53,81 @@ Navigate to `http://127.0.0.1:8080/`. The standalone panels also work directly f
 
 ## Installation and packages
 
-For the illustrated local archive (not a registry publication), use:
+The original illustrated manifests remain private and include matching HTML/CSS/JS/art, not a registry redistribution grant. Existing local source pack/install checks cover 26 art-bearing archives. Historical v0.1.0 release with 28 explicit assets (26 archives plus manifests) and 26 historical public package versions remain immutable; see [historical release](https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/v0.1.0). That earlier edition contained HTML and neutral geometric SVG replacement art; no new version availability follows.
 
-```bash
-npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-one-piece-fan-ui-0.1.0.tgz --ignore-scripts
-```
+The separate proposed strict v0.2.0 includes 24 generic original eligible JS/CSS controls and existing vetted generic type-only selector/fixture declarations plus umbrella. Island Postcard Album held entirely source-only for strict package due fixed CSS original WebP atlas; all 25 source controls remain in illustrated gallery. No source art or runtime rewritten. The strict payload includes audited exact eligible runtime/types, approved code-focused docs, original license and necessary metadata only, no HTML, source art, neutral SVG replacements, examples, named protected data beyond identity, new source-side declarations, media/audio or tools/dependencies.
 
-After the code-only GitHub Packages release is published, authenticate using a classic token with `read:packages` as explained in [Installation](docs/INSTALLATION.md) and use:
+25 candidate identities per destination/scope form ×3 (GitHub organization, personal npm and organization npm) =75 offline variants only after actual generation and verification. Public npm staging remains deferred. New proposed umbrella @brajesh31-dev/one-piece-fan-ui@0.2.0; actual publication not asserted. If you possess real verified archive, install in a clean offline consumer:
 
-```bash
-npm install @brajesh31-dev/one-piece-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-The component commands below target the GitHub registry only, not npmjs.org. They require the corresponding version to have been published. The local illustrated packages continue to work offline. See [package editions](docs/PACKAGES.md) for differences.
+Strict archive has no standalone HTML or images. Individually isolate consumer compatible native markup and labels before deferred script load; supply independently cleared presentation. Existing vetted type declarations describe native selector/fixture shapes, not runtime functions. See [Installation](docs/INSTALLATION.md), [Package editions](docs/PACKAGES.md) and [Release](docs/RELEASE.md). Preserve historical releases; no legacy publisher invocation for strict prep.
 
 ## Component catalog
 
-The commands below are for the code-only registry edition **after publication**. Each panel's README also includes an offline archive command and links to its real example, contracts and tests.
+All 25 original art and source chapters remain; proposed new v0.2.0 status below does not claim publication. Historical v0.1.0 versions preserved; existing component READMEs may retain their original historical install commands and example/contract links.
 
-| Original preview | Component | Chapter | Interaction | GitHub Packages install |
+| Original preview | Component | Chapter | Interaction | Proposed strict v0.2.0 |
 | --- | --- | --- | --- | --- |
-| ![Illustration for Island Postcard Album](island-postcard-album/assets/island-postcard-album.webp) | [Island Postcard Album](island-postcard-album/) | Postcards | Arrange five original island postcard illustrations into a numbered album, choose a layout, edit captions, preserve a named bookmark and undo album edits. | `npm install @brajesh31-dev/one-piece-island-postcard-album@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Postcard Rack](postcard-rack/assets/postcard-rack.webp) | [Postcard Rack](postcard-rack/) | Postcards | Filter an imaginary rack of collected postcards by scene and saved favorites. | `npm install @brajesh31-dev/one-piece-postcard-rack@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Souvenir Tally](souvenir-tally/assets/souvenir-tally.webp) | [Souvenir Tally](souvenir-tally/) | Postcards | Record quantities in fictional market souvenir categories, with adjustable counts and an overall total. | `npm install @brajesh31-dev/one-piece-souvenir-tally@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Island Index](island-index/assets/island-index.webp) | [Island Index](island-index/) | Postcards | Sort fictional postcard groups by island name or collection size, with a live search. | `npm install @brajesh31-dev/one-piece-island-index@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Wax Seal](wax-seal/assets/wax-seal.webp) | [Wax Seal](wax-seal/) | Postcards | Design an original decorative wax seal with a short monogram, shape and color; no official symbol. | `npm install @brajesh31-dev/one-piece-wax-seal@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Shell Catalog](shell-catalog/assets/shell-catalog.webp) | [Shell Catalog](shell-catalog/) | Postcards | Catalog imaginary shell specimens by name, prevent duplicates, and export the local catalog. | `npm install @brajesh31-dev/one-piece-shell-catalog@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Coastal Palette](coastal-palette/assets/coastal-palette.webp) | [Coastal Palette](coastal-palette/) | Postcards | Compose a four-color swatch strip for an illustrated coastal sketch, reorder adjacent colors and copy a local hex list. | `npm install @brajesh31-dev/one-piece-coastal-palette@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Galley Menu](galley-menu/assets/galley-menu.webp) | [Galley Menu](galley-menu/) | Galley | Build an imaginary shared menu by selecting decorative dish cards and calculate the number selected. No dietary advice. | `npm install @brajesh31-dev/one-piece-galley-menu@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Citrus Crates](citrus-crates/assets/citrus-crates.webp) | [Citrus Crates](citrus-crates/) | Galley | Adjust imaginary crate capacities and count filled crates and spare slots. | `npm install @brajesh31-dev/one-piece-citrus-crates@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Tea Tray](tea-tray/assets/tea-tray.webp) | [Tea Tray](tea-tray/) | Galley | Arrange up to six fictional tea cups on an illustrated tray and clear individual positions. | `npm install @brajesh31-dev/one-piece-tea-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Recipe Card Tokens](recipe-card-tokens/assets/recipe-card-tokens.webp) | [Recipe Card Tokens](recipe-card-tokens/) | Galley | Scale an imaginary recipe-card set of decorative paper recipe tokens, not real quantities or dietary guidance. | `npm install @brajesh31-dev/one-piece-recipe-card-tokens@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Galley Tickets](galley-tickets/assets/galley-tickets.webp) | [Galley Tickets](galley-tickets/) | Galley | Manage sample galley order tickets, with priority insertion, first ticket completion and undo. | `npm install @brajesh31-dev/one-piece-galley-tickets@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Pantry Shelf](pantry-shelf/assets/pantry-shelf.webp) | [Pantry Shelf](pantry-shelf/) | Galley | Organize fictional pantry labels by shelf and quantities, preventing duplicate item names. Stock labels only. | `npm install @brajesh31-dev/one-piece-pantry-shelf@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Crew Roles](crew-roles/assets/crew-roles.webp) | [Crew Roles](crew-roles/) | Crew | Assign imaginary crew members to peaceful creative roles, one role per member, with unique assignment validation. | `npm install @brajesh31-dev/one-piece-crew-roles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Chore Rota](chore-rota/assets/chore-rota.webp) | [Chore Rota](chore-rota/) | Crew | Schedule sample creative chores in three fictional time slots; reject double booking of the same crew member or slot. | `npm install @brajesh31-dev/one-piece-chore-rota@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Deck Bunting](deck-bunting/assets/deck-bunting.webp) | [Deck Bunting](deck-bunting/) | Crew | Design decorative pennants for a fictional celebration, adjusting count and alternating colors. | `npm install @brajesh31-dev/one-piece-deck-bunting@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Book Lending](book-lending/assets/book-lending.webp) | [Book Lending](book-lending/) | Crew | Lend fictional library titles to imaginary crew members, mark returns, and report available copies. | `npm install @brajesh31-dev/one-piece-book-lending@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Songbook Playlist](songbook-playlist/assets/songbook-playlist.webp) | [Songbook Playlist](songbook-playlist/) | Crew | Arrange an imaginary songbook sequence, move the selected original title to another slot, and export the list. No copyrighted lyrics or audio. | `npm install @brajesh31-dev/one-piece-songbook-playlist@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Scrapbook Packing](scrapbook-packing/assets/scrapbook-packing.webp) | [Scrapbook Packing](scrapbook-packing/) | Crew | Check off imaginary stationery supplies and calculate the number packed in a paper travel scrapbook. | `npm install @brajesh31-dev/one-piece-scrapbook-packing@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Sail Swatch](sail-swatch/assets/sail-swatch.webp) | [Sail Swatch](sail-swatch/) | Craft | Preview an original decorative fabric swatch with colors, pattern and border choices. Not functional sail design or navigation advice. | `npm install @brajesh31-dev/one-piece-sail-swatch@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Seashell Mosaic](seashell-mosaic/assets/seashell-mosaic.webp) | [Seashell Mosaic](seashell-mosaic/) | Craft | Create a 4×4 original shell mosaic with optional mirror pairing and undo. | `npm install @brajesh31-dev/one-piece-seashell-mosaic@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Nautical Memory](nautical-memory/assets/nautical-memory.webp) | [Nautical Memory](nautical-memory/) | Craft | Match four pairs of original nautical postcard motifs, including a keyboard-friendly restart and attempt count. | `npm install @brajesh31-dev/one-piece-nautical-memory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Harbor Festival Poster](harbor-festival-poster/assets/harbor-festival-poster.webp) | [Harbor Festival Poster](harbor-festival-poster/) | Craft | Compose a local festival poster preview with original headline, subtitle, date, and color theme. No event submission. | `npm install @brajesh31-dev/one-piece-harbor-festival-poster@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Photo Journal](photo-journal/assets/photo-journal.webp) | [Photo Journal](photo-journal/) | Craft | Record a fictional illustrated album entry with date, caption and category, search saved entries, and export the complete archive. | `npm install @brajesh31-dev/one-piece-photo-journal@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| ![Illustration for Souvenir Islands](souvenir-islands/assets/souvenir-islands.webp) | [Souvenir Islands](souvenir-islands/) | Craft | Mark collectible souvenir icons on a decorative fictional island chart; this is not a route planner or real navigation map. | `npm install @brajesh31-dev/one-piece-souvenir-islands@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| ![Illustration for Island Postcard Album](island-postcard-album/assets/island-postcard-album.webp) | [Island Postcard Album](island-postcard-album/) | Postcards | Arrange five original island postcard illustrations into a numbered album, choose a layout, edit captions, preserve a named bookmark and undo album edits. | Source-only (fixed CSS WebP; historic v0.1.0 retained) |
+| ![Illustration for Postcard Rack](postcard-rack/assets/postcard-rack.webp) | [Postcard Rack](postcard-rack/) | Postcards | Filter an imaginary rack of collected postcards by scene and saved favorites. | @brajesh31-dev/one-piece-postcard-rack@0.2.0 candidate |
+| ![Illustration for Souvenir Tally](souvenir-tally/assets/souvenir-tally.webp) | [Souvenir Tally](souvenir-tally/) | Postcards | Record quantities in fictional market souvenir categories, with adjustable counts and an overall total. | @brajesh31-dev/one-piece-souvenir-tally@0.2.0 candidate |
+| ![Illustration for Island Index](island-index/assets/island-index.webp) | [Island Index](island-index/) | Postcards | Sort fictional postcard groups by island name or collection size, with a live search. | @brajesh31-dev/one-piece-island-index@0.2.0 candidate |
+| ![Illustration for Wax Seal](wax-seal/assets/wax-seal.webp) | [Wax Seal](wax-seal/) | Postcards | Design an original decorative wax seal with a short monogram, shape and color; no official symbol. | @brajesh31-dev/one-piece-wax-seal@0.2.0 candidate |
+| ![Illustration for Shell Catalog](shell-catalog/assets/shell-catalog.webp) | [Shell Catalog](shell-catalog/) | Postcards | Catalog imaginary shell specimens by name, prevent duplicates, and export the local catalog. | @brajesh31-dev/one-piece-shell-catalog@0.2.0 candidate |
+| ![Illustration for Coastal Palette](coastal-palette/assets/coastal-palette.webp) | [Coastal Palette](coastal-palette/) | Postcards | Compose a four-color swatch strip for an illustrated coastal sketch, reorder adjacent colors and display a local hex list for manual copying. | @brajesh31-dev/one-piece-coastal-palette@0.2.0 candidate |
+| ![Illustration for Galley Menu](galley-menu/assets/galley-menu.webp) | [Galley Menu](galley-menu/) | Galley | Build an imaginary shared menu by selecting decorative dish cards and calculate the number selected. No dietary advice. | @brajesh31-dev/one-piece-galley-menu@0.2.0 candidate |
+| ![Illustration for Citrus Crates](citrus-crates/assets/citrus-crates.webp) | [Citrus Crates](citrus-crates/) | Galley | Adjust imaginary crate capacities and count filled crates and spare slots. | @brajesh31-dev/one-piece-citrus-crates@0.2.0 candidate |
+| ![Illustration for Tea Tray](tea-tray/assets/tea-tray.webp) | [Tea Tray](tea-tray/) | Galley | Arrange up to six fictional tea cups on an illustrated tray and clear individual positions. | @brajesh31-dev/one-piece-tea-tray@0.2.0 candidate |
+| ![Illustration for Recipe Card Tokens](recipe-card-tokens/assets/recipe-card-tokens.webp) | [Recipe Card Tokens](recipe-card-tokens/) | Galley | Scale an imaginary recipe-card set of decorative paper recipe tokens, not real quantities or dietary guidance. | @brajesh31-dev/one-piece-recipe-card-tokens@0.2.0 candidate |
+| ![Illustration for Galley Tickets](galley-tickets/assets/galley-tickets.webp) | [Galley Tickets](galley-tickets/) | Galley | Manage sample galley order tickets, with priority insertion, first ticket completion and undo. | @brajesh31-dev/one-piece-galley-tickets@0.2.0 candidate |
+| ![Illustration for Pantry Shelf](pantry-shelf/assets/pantry-shelf.webp) | [Pantry Shelf](pantry-shelf/) | Galley | Organize fictional pantry labels by shelf and quantities, preventing duplicate item names. Stock labels only. | @brajesh31-dev/one-piece-pantry-shelf@0.2.0 candidate |
+| ![Illustration for Crew Roles](crew-roles/assets/crew-roles.webp) | [Crew Roles](crew-roles/) | Crew | Assign imaginary crew members to peaceful creative roles, one role per member, with unique assignment validation. | @brajesh31-dev/one-piece-crew-roles@0.2.0 candidate |
+| ![Illustration for Chore Rota](chore-rota/assets/chore-rota.webp) | [Chore Rota](chore-rota/) | Crew | Schedule sample creative chores in three fictional time slots; reject double booking of the same crew member or slot. | @brajesh31-dev/one-piece-chore-rota@0.2.0 candidate |
+| ![Illustration for Deck Bunting](deck-bunting/assets/deck-bunting.webp) | [Deck Bunting](deck-bunting/) | Crew | Design decorative pennants for a fictional celebration, adjusting count and alternating colors. | @brajesh31-dev/one-piece-deck-bunting@0.2.0 candidate |
+| ![Illustration for Book Lending](book-lending/assets/book-lending.webp) | [Book Lending](book-lending/) | Crew | Lend fictional library titles to imaginary crew members, mark returns, and report available copies. | @brajesh31-dev/one-piece-book-lending@0.2.0 candidate |
+| ![Illustration for Songbook Playlist](songbook-playlist/assets/songbook-playlist.webp) | [Songbook Playlist](songbook-playlist/) | Crew | Arrange an imaginary songbook sequence, move the selected original title to another slot, and export the list. No copyrighted lyrics or audio. | @brajesh31-dev/one-piece-songbook-playlist@0.2.0 candidate |
+| ![Illustration for Scrapbook Packing](scrapbook-packing/assets/scrapbook-packing.webp) | [Scrapbook Packing](scrapbook-packing/) | Crew | Check off imaginary stationery supplies and calculate the number packed in a paper travel scrapbook. | @brajesh31-dev/one-piece-scrapbook-packing@0.2.0 candidate |
+| ![Illustration for Sail Swatch](sail-swatch/assets/sail-swatch.webp) | [Sail Swatch](sail-swatch/) | Craft | Preview an original decorative fabric swatch with colors, pattern and border choices. Not functional sail design or navigation advice. | @brajesh31-dev/one-piece-sail-swatch@0.2.0 candidate |
+| ![Illustration for Seashell Mosaic](seashell-mosaic/assets/seashell-mosaic.webp) | [Seashell Mosaic](seashell-mosaic/) | Craft | Create a 4×4 original shell mosaic with optional mirror pairing and undo. | @brajesh31-dev/one-piece-seashell-mosaic@0.2.0 candidate |
+| ![Illustration for Nautical Memory](nautical-memory/assets/nautical-memory.webp) | [Nautical Memory](nautical-memory/) | Craft | Match four pairs of original nautical postcard motifs, including a keyboard-friendly restart and attempt count. | @brajesh31-dev/one-piece-nautical-memory@0.2.0 candidate |
+| ![Illustration for Harbor Festival Poster](harbor-festival-poster/assets/harbor-festival-poster.webp) | [Harbor Festival Poster](harbor-festival-poster/) | Craft | Compose a local festival poster preview with original headline, subtitle, date, and color theme. No event submission. | @brajesh31-dev/one-piece-harbor-festival-poster@0.2.0 candidate |
+| ![Illustration for Photo Journal](photo-journal/assets/photo-journal.webp) | [Photo Journal](photo-journal/) | Craft | Record a fictional illustrated album entry with date, caption and category, search saved entries, and export the complete archive. | @brajesh31-dev/one-piece-photo-journal@0.2.0 candidate |
+| ![Illustration for Souvenir Islands](souvenir-islands/assets/souvenir-islands.webp) | [Souvenir Islands](souvenir-islands/) | Craft | Mark collectible souvenir icons on a decorative fictional island chart; this is not a route planner or real navigation map. | @brajesh31-dev/one-piece-souvenir-islands@0.2.0 candidate |
+
+## Native worked recipes
+
+These 25 source-grounded synthetic examples reflect actual fixture and model logic, not a newly observed browser pass. Source named member inputs used in old examples are replaced by neutral host-owned values for new consumers. Songbook Playlist is fictional title-only ordering, no music, recognized passages, lyrics, audio or playback; this documentation audit does not execute local file exports, actual communications, bookings or external actions.
+
+| Source chapter | Try | Expected | Model / embedding boundary |
+|---|---|---|---|
+| [Island Postcard Album](island-postcard-album/index.html) | Choose Lantern Festival, set zero-position, Move and switch Strip. | 5/5 UNIQUE · STRIP. | Five immutable art identities, order/caption/layout/bookmark state separated; verify named bookmark restores actual prior model. Fixed CSS WebP atlas makes whole component source-only in strict v0.2.0. |
+| [Postcard Rack](postcard-rack/index.html) | Save Blue Harbor, select Harbor and favorites-only. | 1 POSTCARDS. | Favorites Set remains independent of visible scene filter; unsaving removes favorite without deleting source catalog. |
+| [Souvenir Tally](souvenir-tally/index.html) | Add Cloth pennant to initial three model tokens. | 4 SOUVENIRS. | Local named counters and total; check decrement at zero before adding extra. No actual purchase, souvenir inventory or spending. |
+| [Island Index](island-index/index.html) | Sort by count and search snow. | 1 ISLANDS. | Fixed fictional postcard categories and search projection, not real island geography. |
+| [Wax Seal](wax-seal/index.html) | Switch Square and type ABC. | SQUARE SEAL. | Generic monogram shape and color only; no official symbol, credential, signature or forgery. |
+| [Shell Catalog](shell-catalog/index.html) | Add default Spiral specimen twice. | 1 SHELLS. | Duplicate-name rejection; optional local JSON definitions, no real specimen identification or actual export here. |
+| [Coastal Palette](coastal-palette/index.html) | Set first swatch #008877 then Swap with second. | #b44b3b · #008877 · #dca53e · #fff8e4. | Selected index replacement, adjacent swap disabled at last slot. Text hex list displayed for manual copying; no clipboard API or physical ink guidance. |
+| [Galley Menu](galley-menu/index.html) | Select two different fictional menu cards. | 2 MENU CARDS. | Toggle local selection Set, not dietary information, ordering or real meal. |
+| [Citrus Crates](citrus-crates/index.html) | Set tokens 12 at capacity six. | 2 CRATES · 0 FREE SLOTS. | Ceiling division and remainder capacity, integer constraints; zero tokens gives zero crates, invalid blank/negative clears output. Not actual packaging or freight calculation. |
+| [Tea Tray](tea-tray/index.html) | Activate empty Tray slot 2. | 3/6 CUPS. | Six local cells, occupied click toggles/removes decorative token; no actual food service. |
+| [Recipe Card Tokens](recipe-card-tokens/index.html) | Set decorative token sets to three. | 15 STICKERS. | Paper-sticker counts only; no ingredients, cooking or dietary quantities. |
+| [Galley Tickets](galley-tickets/index.html) | Add default ticket, choose Fruit/priority, add and Serve. | 1 WAITING. | Local monotonically assigned ticket IDs, priority prepends, serve first and Undo restores history; no orders or payment. |
+| [Pantry Shelf](pantry-shelf/index.html) | Add default mock Tea label twice. | 2 LABELLED ITEMS. | Existing item plus valid add; duplicate label rejected. Synthetic shelf labels only, not physical storage or inventory service. |
+| [Crew Roles](crew-roles/index.html) | Assign first synthetic host member to first role; choose different neutral host member and Songbook keeper, assign. | 2 ASSIGNED. | Host values generic; reject role held by another key and allow reassignment. Songbook role text only, no media/playback. |
+| [Chore Rota](chore-rota/index.html) | Add first mock time slot; choose Midday and separate neutral host member, add. | 2/3 SLOTS. | Three exact symbolic slots; reject occupied slot or duplicate member. Named source input options excluded; no actual work schedule. |
+| [Deck Bunting](deck-bunting/index.html) | Set count nine and first color #ffcc00. | 9 PENNANTS. | Decorative SVG shape count and alternating fills, not deck construction, sailing or real equipment. |
+| [Book Lending](book-lending/index.html) | Lend default title once, then repeat. | 2 AVAILABLE. | Three fictional titles, only one active borrower per title, local return clears; use neutral host member values. No actual borrowing or payment. |
+| [Songbook Playlist](songbook-playlist/index.html) | Choose fourth fictional title and move to first slot. | 4 SONGS. | Fixed original text-only title array; move removes/reinserts same title. Optional local JSON definition, no song reproduction, lyrics, notes, audio or playback and no export here. |
+| [Scrapbook Packing](scrapbook-packing/index.html) | Check a stationery item; Pack all. | 5/5 PACKED. | Local readiness Set or list only; no travel gear, survival or actual packing advice. |
+| [Sail Swatch](sail-swatch/index.html) | Select Check motif and first color #ffcc00. | CHECK SWATCH. | Decorative CSS fabric motif, not functional sail design, sailing or navigational advice. |
+| [Seashell Mosaic](seashell-mosaic/index.html) | Activate Tile 1 empty with mirror enabled. | 2/16 TILES. | Paired grid painting, snapshot undo restores both; not real shell collecting/physical crafting. |
+| [Nautical Memory](nautical-memory/index.html) | Reveal Cards 1 and 6. | 1/4 PAIRS · 1 MOVES. | Fixed decorative matching deck and attempt count; mismatch/hide separate state, no gambling. |
+| [Harbor Festival Poster](harbor-festival-poster/index.html) | Enter Lantern Night and select Night theme. | Lantern Night headline. | Local poster title/theme CSS preview, no actual event submission or invitation. |
+| [Photo Journal](photo-journal/index.html) | Add default synthetic caption, filter to garden. | 0/1 ENTRIES. | Filter controls visibility but retains model array; optional local complete JSON export definition, no real memories or actual file exported here. |
+| [Souvenir Islands](souvenir-islands/index.html) | Click first collectible on fictional island chart. | 1/4 COLLECTED. | Local decorative token Set and counts, no geographic route, navigation, location tracking or collecting real objects. |
+
+The complete original illustrated component guidance and fixture examples remain linked; use source page and matching IDs as reference for separately supplied compatible host markup. The 24 eligible scripts are immediately executed IIFEs, not exported constructors or documented custom event API. Existing generic type-only selectors and fixture definitions are not runtime objects. Each consumer runs one standalone document before loading installed JS/CSS. Actual installed response bytes must match audited source, not a source fallback.
 
 ## Embedding and examples
 
@@ -124,7 +155,7 @@ tools/                                   # browser, static, pack and security va
 .github/                                 # CI, Pages, manual release/packages and templates
 ```
 
-The gallery's iframe loads local component pages; component source uses native DOM APIs and CSS. There are zero runtime npm dependencies. Only the browser-test runtime uses version-locked development tooling.
+The gallery's iframe loads local component pages; component source uses native DOM APIs, document-global selectors and CSS. Strict installed consumers supply their own compatible markup/labels and separate isolated document. There are zero runtime npm dependencies. Only the browser-test runtime uses version-locked development tooling.
 
 ## Accessibility and privacy
 
@@ -152,7 +183,7 @@ npm run test:examples                # executable fixture-driven embedding check
 - [Changelog](CHANGELOG.md) · [release process](docs/RELEASE.md) · [package editions](docs/PACKAGES.md)
 - [Security policy](SECURITY.md) · [threat model](docs/THREAT_MODEL.md) · [dependency update policy](docs/DEPENDENCIES.md)
 
-Pages publishes only after integrity and browser checks. A manually dispatched release workflow builds code-only, checksummed archives; a separate manual GitHub Packages workflow publishes only staged registry packages after checks. Nothing is published automatically to the public npm registry.
+Historical v0.1.0 neutral HTML/SVG release and package workflow evidence remain immutable. Proposed strict v0.2.0 requires source and separate actual installed/browser/allowlist checks at exact SHA; Pages, named GitHub release, package visibility, security/advisory and offline prep are independent results. Public npm staging deferred; no new publication asserted.
 
 ## Contribute and license
 
@@ -178,13 +209,13 @@ Photo Journal owns an array of entries and separately filters display by caption
 
 Each component README links detailed guides, fixture-backed executable example, typed selectors, independent interaction test and contract test. Install illustrated local archives only after packing offline. Open the component's index.html in your local project package folder, or serve the complete folder on a loopback HTTP server. Keep CSS, JS and artwork in relative paths; there is no runtime framework constructor. Run the example under local HTTP so its same-origin fixture can load. This setup provides interaction without backend.
 
-The code-only edition substitutes neutral geometric SVGs. GitHub Packages commands describe intended verified versions; authentication may be required. The illustrated preview does not grant permission to reuse fan-derived images or trademark material. No public npm registry. See [packages](docs/PACKAGES.md), [release](docs/RELEASE.md), [security](SECURITY.md).
+The historical v0.1.0 edition substituted neutral geometric SVG and included HTML. Strict proposed v0.2.0 has no HTML/artwork (including neutral replacements), source examples/new declarations/media; Island Postcard Album held. Old install commands refer to historical versions and are not new release evidence. Public npm staging deferred. See [packages](docs/PACKAGES.md), [release](docs/RELEASE.md), [security](SECURITY.md).
 
 ### Manual QA and production maintenance
 
 Try gallery filter and search from a clean server at 930, 390 and 320 CSS pixels. Check preview iframe resizes and component loads independently. At each width test mouse and keyboard; verify visible summary, focus transition, invalid or disabled state. A layout may look polished while model is incorrect, so tests use real control transitions and visible results rather than screenshots alone.
 
-Static contract validates actual selectors, manifests, fixture and asset paths. Independent browser tests verify logic and responsive bounds; examples drive native inputs/buttons within same-origin iframes. Clean package checks use offline npm, scripts disabled, verify installed runtime and developer paths. Neutral edition has its own archive/browser gates. Pages assembly copies 205 intentional runtime/example files, and test uses built directory.
+Static contract validates actual selectors, manifests, fixture and asset paths. Independent browser tests verify logic and responsive bounds; examples drive native inputs/buttons within same-origin iframes. Clean package checks use offline npm, scripts disabled, verify installed runtime and developer paths. Historical neutral edition gates are separate from strict archive/installed response verification. Pages assembly copies 205 intentional runtime/example files, and test uses built directory.
 
 The source policy is zero production dependencies; only locked browser toolchain is used in development. Read-only security scan checks manifests and suspicious runtime primitives with separate advisory audit. These are limited checks not proof of permanent safety. Report reproducible bugs via issue forms, include fictitious data and commit, and use private vulnerability reporting for security issues.
 
