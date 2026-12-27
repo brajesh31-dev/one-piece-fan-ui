@@ -22,3 +22,10 @@ In the sample, `#summary` must expose 4 SONGS. Verify that focus remains visible
 Native selects, numbered text ordering and explicit action. Titles only, no audio or lyrics and no audio controls.
 
 Try the actual sequence: Choose Harbor Waltz and first position then Move; title becomes first. Export array starts Harbor Waltz. Move another title to last; still 4. Inspect focus after every redraw using Tab/Shift+Tab. Repeat at 930, 390 and 320 CSS pixels with reduced-motion preference; check the visible labels and summary while ignoring decorative color/image cues. A responsive keyboard interaction test is not complete assistive technology or WCAG certification. Record a focus or label defect using the actual control name, input value, viewport and expected state.
+
+
+## Source-specific keyboard and state check
+
+Native title and slot selects, explicit Move, static numbered rows. Display count alone does not verify order; use row text. No actual audio actions.
+
+Static inspection does not establish current browser or assistive-technology results.
