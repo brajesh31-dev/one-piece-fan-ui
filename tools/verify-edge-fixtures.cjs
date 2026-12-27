@@ -21,7 +21,7 @@ const act=async(page,a)=>{
  const l=a.kind==='named'?page.getByRole('button',{name:a.name,exact:true}):page.locator(a.selector);
  switch(a.kind){
  case 'fill':await l.fill(a.value);break;
- case 'select':await l.selectOption(a.value);break;
+ case 'select':await l.selectOption({value:a.value});break;
  case 'named':case 'click':await l.click();break;
  case 'press':assert.equal(typeof a.key,'string');await l.press(a.key);break;
  default:throw Error('Unknown action '+a.kind);
