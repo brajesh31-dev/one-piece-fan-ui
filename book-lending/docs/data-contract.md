@@ -7,7 +7,7 @@ Initial summary: **3 AVAILABLE**. The source uses ephemeral local page state. Do
 ## Input targets
 
 - `#book` (select, Book); options: Island poems, Ocean sketches, Galley stories
-- `#person` (select, Borrower); options: Robin, Usopp, Chopper
+- `#person` (select, Borrower); options: existing source presets (consumer supplies neutral fictional labels)
 - `#lend` (button, Lend title)
 
 ## Application outputs
@@ -17,6 +17,12 @@ Initial summary: **3 AVAILABLE**. The source uses ephemeral local page state. Do
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `2 AVAILABLE`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## Source-specific edge behavior
+
+Private fixed title keys hold null or current selected borrower label. Lend rejects when chosen title already has value; same borrower may hold multiple title keys (no per-person cap). Return clears title; status from failed attempt can stay visible after successful return/lend. Borrower labels are host-owned original HTML, not generic JS. Supply neutral fictional options in code-only host; no actual borrowing, records or library account.
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived additional checks without replacing the original existing scenario. Browser execution is separate.
 
 ## State transitions and invariants
 
