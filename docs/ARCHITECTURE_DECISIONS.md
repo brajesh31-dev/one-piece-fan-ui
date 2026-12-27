@@ -20,7 +20,7 @@
 
 **Context:** Original fan-inspired artwork is part of the illustrated gallery but software licensing excludes that art and underlying anime property.
 
-**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 separate staging replaced WebPs with neutral SVGs and included HTML. Strict proposed v0.2.0 instead contains exact generic JS/CSS and vetted existing type-only declarations plus approved docs/license/metadata; no HTML/art/examples, Island Postcard Album held due CSS dependency. Separately authorized actual publication only after strict checks; public npm staging deferred.
+**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 separate staging replaced WebPs with neutral SVGs and included HTML. Verified strict GitHub v0.2.0 instead contains exact generic JS/CSS and vetted existing type-only declarations plus approved docs/license/metadata; no HTML/art/examples, Island Postcard Album held due CSS dependency. Separately authorized actual publication only after strict checks; public npm staging deferred.
 
 **Tradeoffs:** The historic neutral edition looks different but preserved source interaction; strict candidate contains no complete page, markup or visual assets. Consumers need compatible native host documents and independently cleared art. Historical artifacts remain unchanged. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
 
