@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "postcard-rack",
+  "scenario": "Favorites Set persists independently of scene filter; favorite-only flag remains when category changes. Unsave while favorite-only can remove focused button. Zero visible rows valid. No export or real travel.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 POSTCARDS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Save Blue Harbor"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 POSTCARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#favorites",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 POSTCARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#scene",
+        "value": "Garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 POSTCARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#scene",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 POSTCARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Unsave Blue Harbor"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 POSTCARDS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "b64f4337ee127284edf7328130a857895447d81add50ef0d9e606d23ff90f8f4"
+}
