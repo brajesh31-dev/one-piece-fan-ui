@@ -64,7 +64,12 @@
     "test:examples": "node tools/test-examples.cjs",
     "test:pack": "bash tools/verify-pack.sh",
     "test:security": "node tools/verify-security.cjs",
-    "pack:code-only": "node tools/stage-code-packages.cjs"
+    "pack:code-only": "node tools/stage-code-packages.cjs",
+    "test:docs": "node tools/verify-doc-links.cjs",
+    "test:edge-static": "node tools/verify-edge-static.cjs",
+    "test:edge": "node tools/verify-edge-fixtures.cjs",
+    "pack:strict-code-only": "node tools/build-one-piece-code-packages.mjs",
+    "verify:strict-code-only": "node tools/verify-one-piece-code-packages.mjs"
   },
   "homepage": "https://brajesh31-dev.github.io/one-piece-fan-ui/",
   "bugs": {
