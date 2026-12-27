@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "citrus-crates",
+  "scenario": "Tokens integer 0–120, capacity1–12. Blank token explicitly invalid, invalid clears cards. Explicit zero valid zero crates and zero free slots. Valid count ceiling division and free slots derived. Fictional sticker/token packing, not actual food transport/storage.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 CRATES · 1 FREE SLOTS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tokens",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tokens",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CRATES · 0 FREE SLOTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#capacity",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#capacity",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CRATES · 0 FREE SLOTS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "209cca308615869ef286ec5d6bd8671b0732cffc69df1ba1d3ffd6c52343b4a4"
+}
