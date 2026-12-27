@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "souvenir-tally",
+  "scenario": "Fixed three quantities. Remove disabled for selected zero count; changing category redraws disabled flag without altering total. Add no explicit upper cap, no undo/reset or actual goods.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 SOUVENIRS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#item",
+        "value": "Cloth pennant"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#remove",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SOUVENIRS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#remove",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#item",
+        "value": "Shell card"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#remove",
+          "expected": false
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "cbde2a57b0b66f11909b23e525200ff92f4662bb533c264fb8b3da06b35045fb"
+}
