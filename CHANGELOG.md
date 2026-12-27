@@ -9,4 +9,13 @@
 - Independently executable behavioral tests and package verification.
 - Root security policy, contribution/support guidance, structured issue templates, Pages verification, manual code-only release and registry workflows.
 
-The tag and GitHub Packages publication date are recorded by GitHub when the maintainer releases this candidate; this changelog alone is not a publication claim.
+The historical v0.1.0 release is verified (28 assets, 26 historical public package versions); preserve old neutral HTML/SVG artifacts unchanged. This record is not v0.2.0 publication evidence.
+
+## Unreleased – proposed strict v0.2.0
+
+- Preserve all 25 source controls, 26 existing WebPs, original gallery and original software.
+- Preserve historical v0.1.0 neutral HTML/SVG release and 26 public package versions.
+- Document exact 24 eligible original JS/CSS runtimes and existing audited generic type-only declarations plus umbrella, with approved docs/license/metadata and no HTML/art/neutral replacements/source examples/new declarations/media.
+- Island Postcard Album source-only in strict edition due CSS WebP. Other generic host values use neutral fictional inputs, not named source fixtures.
+- Add actual source-native worked recipes and strict installed path/byte verification guidelines. Songbook Playlist title text only, no actual audio or file exports.
+- Public npm staging deferred; source, historic neutral, new strict archive, installed browser, Pages/security and authorized external result separate. No new publication asserted.
