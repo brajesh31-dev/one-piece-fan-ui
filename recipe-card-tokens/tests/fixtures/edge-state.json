@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "recipe-card-tokens",
+  "scenario": "DOM numeric input order sets/citrus/tea. All nonnegative integers, sets1–20, sticker counts<=12; blank NaN invalid clears cards, category zero valid with cards. No actual recipes, dietary guidance or food prep.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "10 STICKERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#citrus",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#citrus",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 STICKERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tea",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STICKERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sets",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#tokens .card",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; hosted/browser verification pending; original source tests unchanged",
+  "sourceSha256": "e6b7d1a32fc0c251dc50e5862554a018ede2699c789631f7e0d4afa6dfd4b7da"
+}
