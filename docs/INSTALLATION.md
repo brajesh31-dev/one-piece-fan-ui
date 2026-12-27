@@ -21,9 +21,9 @@ npm install --offline ./brajesh31-dev-one-piece-island-postcard-album-0.1.0.tgz 
 
 For the umbrella illustrated package replace `./island-postcard-album` with `.` and use the corresponding archive filename.
 
-## GitHub Packages (code-only edition)
+## Historical verified v0.1.0 (neutral HTML/SVG edition)
 
-Only when the release and package version are visible in GitHub, configure npm authentication with a GitHub classic PAT with the minimum `read:packages` permission to your local environment. Do not enter the token in project source or share it. In your user-level npm configuration use an environment-variable reference, not a literal token:
+For historical v0.1.0 verified version only, configure npm authentication with a GitHub classic PAT with the minimum `read:packages` permission to your local environment. Do not enter the token in project source or share it. In your user-level npm configuration use an environment-variable reference, not a literal token:
 
 ```ini
 @brajesh31-dev:registry=https://npm.pkg.github.com
@@ -37,7 +37,7 @@ npm install @brajesh31-dev/one-piece-fan-ui@0.1.0 --registry=https://npm.pkg.git
 npm install @brajesh31-dev/one-piece-island-postcard-album@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-Every component has its exact command in the catalog and its README. Use the installed HTML, CSS and JS together; this is static software, not a framework module with an import API. The registry package contains neutral decorative art; browse Pages for the unofficial illustrated version.
+Historical v0.1.0 component commands remain in their existing guides. Its installed HTML, CSS and JS remain together; the registry edition used neutral decorative SVG art. These old names/versions are not strict proposed v0.2.0. Browse Pages for original illustrated source.
 
 [Official authentication details](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
 
@@ -51,7 +51,7 @@ You can also install the umbrella archive, which includes each named component f
 
 - Direct standalone HTML should load native runtime and art from relative paths; examples and gallery preview are best tested through HTTP.
 - An output of Expected but no matching model indicates a fixture or source mismatch; compare actual selector value and native event events.
-- Missing image indicates path or package allowlist issue. Inspect installed paths and the appropriate edition; code-only packages intentionally substitute SVG.
+- Missing image indicates path or package allowlist issue. Inspect installed paths and the appropriate edition; historical neutral packages intentionally substituted SVG; strict v0.2.0 excludes all art/HTML.
 - An npm authentication or version mismatch for GitHub registry does not invalidate offline archives. Verify publication first, then use correct scoped registry authentication.
 - Never request another developer's PAT in an issue report or paste literal tokens in project files. Use authorized local secret storage and the documented registry host.
 
@@ -70,3 +70,13 @@ If importing the umbrella collection, serve its root and retain all component fo
 Production panels require no npm runtime dependency and install offline from local archives. Browser automation is optional development tooling under tools/test-runtime; its separate locked dependency must be installed from its verified source and managed browser downloaded when available. It is not included as a runtime requirement for gallery visitors. Follow [testing](TESTING.md) for checks and exact limitations if the installer is unavailable.
 
 The code-only GitHub Packages version is not a prerequisite to use the illustrated source. If registry publication or visibility is pending, use the local archive route; do not attempt a different registry host or bypass package authentication.
+
+## Proposed strict v0.2.0 consumer
+
+The strict candidate provides 24 eligible original JS/CSS and vetted existing type-only selector/fixture declarations plus umbrella, not runnable HTML or artwork. Island Postcard Album held entirely due fixed CSS WebP atlas, its historical public v0.1.0 and original source remain intact. Proposed example @brajesh31-dev/one-piece-postcard-rack@0.2.0 and umbrella @brajesh31-dev/one-piece-fan-ui@0.2.0 are not yet asserted publicly available. Once actual verified archive exists, install in clean offline consumer:
+
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
+
+Individual source-derived slug.js/css and umbrella slug/slug.js/css plus old type-only declarations; inspect actual manifest export paths. The IIFE expects compatible native document before load; for Postcard Rack supply #scene, #favorites, #rack and #summary and semantic controls/labels based on [source page](../postcard-rack/index.html) and [source runtime](../postcard-rack/postcard-rack.js). Existing types describe selectors/fixture data, not callable module exports. Isolate each document; independently cleared art and neutral synthetic values only. Crew Roles, Chore Rota and Book Lending host names must not be source character defaults. Songbook Playlist is text-only, never audio.
+
+Strict browser evidence requires actual installed JS/CSS HTTP paths and response bytes; independently authorized source HTML/art fixture outside package, no source fallback. Historical HTML/neutral artwork gate not strict proof. Public npm staging deferred, no new registry claim. See [Package editions](PACKAGES.md) and [Release](RELEASE.md).
