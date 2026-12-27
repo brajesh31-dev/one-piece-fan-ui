@@ -29,3 +29,7 @@ Native shape/color/monogram fields redraw local SVG with circle or rounded recta
 | Example expected text | SQUARE SEAL |
 
 No export, official emblem, or actual document seal. Private in-page state is not an exported JavaScript API. DOM IDs, accessible labels and visible summary identify the integration boundary. To extend the model, update actual source plus the control contract, typed selectors, fixtures and browser test coherently. Never relax an expected assertion just to conceal a regression.
+
+## Additional native edge contract
+
+Shape Circle/Square selects SVG circle or rounded rect. Monogram raw literal text, no uppercase conversion or nonempty validation. Color updates fill only. No official seal/credential, physical wax procedure or export. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records expected transitions from fresh source; hosted validation pending. Existing runtime/fixtures unchanged.
